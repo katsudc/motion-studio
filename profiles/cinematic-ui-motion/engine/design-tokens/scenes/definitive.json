@@ -1,0 +1,156 @@
+{
+ "film": "definitive",
+ "composition": "FeelEveryBeatDefinitive",
+ "fps": 60,
+ "seconds": 20,
+ "note": "The approved film (v2.json) with real records on the shelf. Only differences are listed.",
+ "sameAsV2": ["cues", "camera", "light", "layout"],
+ "differentFromV2": [],
+ "type": [
+  {
+   "text": "Currents",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Tame Impala",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "After Hours",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "The Weeknd",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Blonde",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Frank Ocean",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Random Access Memories",
+   "size": 35.86776859504131,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Daft Punk",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "AM",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Arctic Monkeys",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "UTOPIA",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Travis Scott",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "HIT ME HARD AND SOFT",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Billie Eilish",
+   "size": [30, 38],
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "DAMN.",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Kendrick Lamar",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "BIRDS OF A FEATHER",
+   "size": 70.03395585738538,
+   "weight": 700,
+   "tracking": -0.028,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "3:30",
+   "size": [26, 32],
+   "weight": 500,
+   "tracking": 0,
+   "align": "right",
+   "firstColor": "#66696C"
+  }
+ ],
+ "timingsNotInV2": []
+}

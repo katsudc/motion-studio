@@ -1,0 +1,1265 @@
+{
+ "$about": "Brand-independent technical values of the approved films. A = technical (this file), B = identity (identity.spotify.json), scene values = scenes/*.json. status: engine = a default in reusable-core; observed = the range the films used, written in their scenes.",
+ "frame": {
+  "status": "engine",
+  "source": "reusable-core/configuration/engine.ts",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "focal": 1600,
+  "horizontalLensDegrees": 61.9,
+  "unit": "one world unit is one pixel at camera distance = focal"
+ },
+ "exposure": {
+  "status": "engine",
+  "source": "reusable-core/configuration/engine.ts, compositing/Stage.tsx",
+  "samplesPerFrame": 64,
+  "shutterAngle": 210,
+  "adaptiveFrom": 32,
+  "most": 4,
+  "perPixel": 1.6,
+  "shutterShape": 0.75,
+  "rule": "samples rise with how far the camera travels in a frame, up to samples x most; motion blur, depth of field and anti-aliasing come from the same samples"
+ },
+ "bloom": {
+  "status": "engine",
+  "levels": [0.5, 0.42, 0.27, 0.15, 0.075, 0.035, 0.012],
+  "base": 0.008,
+  "threshold": 0.92,
+  "gain": 0.05,
+  "note": "level 1 is half resolution, every next one half of that"
+ },
+ "finish": {
+  "status": "engine",
+  "vignette": 0.34,
+  "vignetteFrom": 0.7,
+  "vignetteTo": 2.1,
+  "shoulder": 0.8,
+  "whiten": 0.2,
+  "dither": 0.0085
+ },
+ "easings": {
+  "status": "engine",
+  "source": "reusable-core/animation/curves.ts",
+  "curves": {
+   "fly": {
+    "bezier": [0.62, 0.02, 0.1, 1],
+    "use": "Camera moves: leaves with intent, lands long."
+   },
+   "out": {
+    "bezier": [0.12, 0.9, 0.18, 1],
+    "use": "Things arriving."
+   },
+   "in": {
+    "bezier": [0.72, 0, 0.92, 0.36],
+    "use": "Things leaving, or being pulled in."
+   },
+   "inOut": {
+    "bezier": [0.76, 0, 0.2, 1],
+    "use": null
+   },
+   "inOutSoft": {
+    "bezier": [0.5, 0, 0.12, 1],
+    "use": null
+   },
+   "glide": {
+    "bezier": [0.3, 0.12, 0.2, 1],
+    "use": "The shelf: quick to speed, long to settle. The cover ticks are timed from it."
+   },
+   "fill": {
+    "bezier": [0.5, 0.05, 0.35, 1],
+    "use": "The bar filling: hesitates, then commits."
+   },
+   "pull": {
+    "bezier": [0.42, 0, 0.12, 1],
+    "use": "The big pullback: already moving when you notice it."
+   },
+   "run": {
+    "bezier": [0.6, 0.05, 0.6, 0.98],
+    "use": "The full stop crossing the headline: arrives at speed, stops on the beat."
+   },
+   "wire": {
+    "bezier": [0.5, 0.1, 0.3, 1],
+    "use": null
+   },
+   "whip": {
+    "bezier": [0.66, 0, 0.06, 1],
+    "use": "Camera: a hard launch, then a long, exact landing."
+   },
+   "heavy": {
+    "bezier": [0.5, 0, 0.1, 1],
+    "use": "Camera: heavier, for pullbacks."
+   },
+   "hop": {
+    "bezier": [0.36, 0, 0.22, 1],
+    "use": "The light, jumping from word to word."
+   },
+   "door": {
+    "bezier": [0.22, 0.3, 0.12, 1],
+    "use": "A door swinging open: free at first, then damped."
+   }
+  },
+  "other": {
+   "linear": "x",
+   "quart": "1 - (1 - x)^4"
+  },
+  "secondsUsed": {
+   "inOut": {
+    "min": 0.12,
+    "max": 1.936,
+    "n": 222
+   },
+   "out": {
+    "min": 0.1,
+    "max": 2.79,
+    "n": 218
+   },
+   "inOutSoft": {
+    "min": 0.34,
+    "max": 2.006,
+    "n": 41
+   },
+   "door": {
+    "min": 0.72,
+    "max": 0.72,
+    "n": 2
+   },
+   "linear": {
+    "min": 0.01,
+    "max": 3.7,
+    "n": 18
+   },
+   "pull": {
+    "min": 0.777,
+    "max": 0.84,
+    "n": 24
+   },
+   "in": {
+    "min": 0.035,
+    "max": 0.32,
+    "n": 15
+   },
+   "whip": {
+    "min": 0.34,
+    "max": 0.86,
+    "n": 27
+   },
+   "glide": {
+    "min": 0.4,
+    "max": 1.3,
+    "n": 7
+   },
+   "heavy": {
+    "min": 0.66,
+    "max": 0.842,
+    "n": 8
+   }
+  }
+ },
+ "springs": {
+  "status": "observed",
+  "source": "reusable-core/animation/springs.ts",
+  "formula": "1 - exp(-d w x) (cos(wd x) + d w / wd sin(wd x)), w = pi f, wd = w sqrt(1 - d^2)",
+  "used": [
+   {
+    "frequency": 2.6,
+    "damping": 0.9,
+    "overshoot": 0.002,
+    "places": ["src/feel-every-beat-v2/scenes/light.ts:58", "src/music-first/kit/light.ts:145"]
+   },
+   {
+    "frequency": 3.3,
+    "damping": 0.84,
+    "overshoot": 0.008,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:138", "src/music-first/kit/player.ts:55"]
+   },
+   {
+    "frequency": 3.5,
+    "damping": 0.86,
+    "overshoot": 0.005,
+    "places": ["src/feel-every-beat-v2/scenes/title.ts:67"]
+   },
+   {
+    "frequency": 3.7,
+    "damping": 0.86,
+    "overshoot": 0.005,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:137", "src/music-first/kit/player.ts:54"]
+   },
+   {
+    "frequency": 4.2,
+    "damping": 0.82,
+    "overshoot": 0.011,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:139", "src/music-first/kit/player.ts:56"]
+   },
+   {
+    "frequency": 4.4,
+    "damping": 0.84,
+    "overshoot": 0.008,
+    "places": ["src/music-first/premium/slogan.ts:14"]
+   },
+   {
+    "frequency": 4.4,
+    "damping": 0.8,
+    "overshoot": 0.015,
+    "places": ["src/music-first/premium/slogan.ts:15"]
+   },
+   {
+    "frequency": 4.6,
+    "damping": 0.78,
+    "overshoot": 0.02,
+    "places": ["src/feel-every-beat-v2/scenes/light.ts:63", "src/music-first/kit/light.ts:158"]
+   },
+   {
+    "frequency": 4.6,
+    "damping": 0.8,
+    "overshoot": 0.015,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:139", "src/feel-every-beat-v2/scenes/title.ts:68", "src/music-first/premium/slogan.ts:16", "src/music-first/premium/stats.ts:178"]
+   },
+   {
+    "frequency": 4.7,
+    "damping": 0.8,
+    "overshoot": 0.015,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:108", "src/music-first/premium/stats.ts:147"]
+   },
+   {
+    "frequency": 5,
+    "damping": 0.72,
+    "overshoot": 0.038,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:61", "src/music-first/premium/stats.ts:99"]
+   },
+   {
+    "frequency": 5,
+    "damping": 0.8,
+    "overshoot": 0.015,
+    "places": ["src/feel-every-beat-v2/scenes/title.ts:95", "src/music-first/premium/slogan.ts:45"]
+   },
+   {
+    "frequency": 5,
+    "damping": 0.9,
+    "overshoot": 0.002,
+    "places": ["src/feel-every-beat-v2/scenes/title.ts:109", "src/music-first/kit/title.ts:86"]
+   },
+   {
+    "frequency": 5.2,
+    "damping": 0.72,
+    "overshoot": 0.038,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:196", "src/music-first/kit/player.ts:234"]
+   },
+   {
+    "frequency": 5.2,
+    "damping": 0.8,
+    "overshoot": 0.015,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:139", "src/music-first/premium/stats.ts:178"]
+   },
+   {
+    "frequency": 5.2,
+    "damping": 0.78,
+    "overshoot": 0.02,
+    "places": ["src/feel-every-beat-v2/scenes/title.ts:69", "src/music-first/premium/slogan.ts:17"]
+   },
+   {
+    "frequency": 5.4,
+    "damping": 0.78,
+    "overshoot": 0.02,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:33", "src/music-first/premium/stats.ts:71"]
+   },
+   {
+    "frequency": 5.8,
+    "damping": 0.74,
+    "overshoot": 0.032,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:182", "src/feel-every-beat-v2/scenes/stats.ts:109", "src/feel-every-beat-v2/scenes/stats.ts:154", "src/music-first/kit/player.ts:205", "src/music-first/premium/stats.ts:148", "src/music-first/premium/stats.ts:193"]
+   },
+   {
+    "frequency": 6,
+    "damping": 0.64,
+    "overshoot": 0.073,
+    "places": ["src/feel-every-beat-v2/scenes/title.ts:74", "src/music-first/premium/slogan.ts:22"]
+   },
+   {
+    "frequency": 6.2,
+    "damping": 0.62,
+    "overshoot": 0.084,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:191", "src/music-first/kit/player.ts:229"]
+   },
+   {
+    "frequency": 6.4,
+    "damping": 0.7,
+    "overshoot": 0.046,
+    "places": ["src/feel-every-beat-v2/scenes/shelf.ts:136", "src/music-first/kit/player.ts:53"]
+   },
+   {
+    "frequency": 6.4,
+    "damping": 0.74,
+    "overshoot": 0.032,
+    "places": ["src/feel-every-beat-v2/scenes/stats.ts:154", "src/music-first/premium/stats.ts:193"]
+   }
+  ]
+ },
+ "hits": {
+  "status": "observed",
+  "formula": "exp(-(t - at) / tail)",
+  "tails": {
+   "0.09": ["src/music-first/premium/stats.ts:32"],
+   "0.1": ["src/feel-every-beat-v2/scenes/light.ts:132", "src/feel-every-beat-v2/scenes/stats.ts:60", "src/feel-every-beat-v2/scenes/stats.ts:88", "src/music-first/kit/light.ts:280", "src/music-first/premium/stats.ts:98", "src/music-first/premium/stats.ts:127"],
+   "0.11": ["src/feel-every-beat-v2/scenes/stats.ts:32", "src/feel-every-beat-v2/scenes/title.ts:89", "src/music-first/premium/slogan.ts:39", "src/music-first/premium/stats.ts:70"],
+   "0.12": ["src/feel-every-beat-v2/scenes/shelf.ts:201", "src/feel-every-beat-v2/scenes/stats.ts:110", "src/feel-every-beat-v2/scenes/title.ts:110", "src/music-first/kit/player.ts:239", "src/music-first/kit/title.ts:87", "src/music-first/premium/stats.ts:149"],
+   "0.13": ["src/feel-every-beat-v2/scenes/light.ts:133", "src/music-first/kit/light.ts:281"],
+   "0.14": ["src/feel-every-beat-v2/scenes/room.ts:15", "src/feel-every-beat-v2/scenes/room.ts:25", "src/music-first/premium/film.ts:26", "src/music-first/premium/film.ts:35", "src/music-first/emotional/night.ts:60"],
+   "0.16": ["src/feel-every-beat-v2/scenes/room.ts:18", "src/music-first/premium/film.ts:29"],
+   "0.18": ["src/feel-every-beat-v2/scenes/stats.ts:46", "src/feel-every-beat-v2/scenes/title.ts:86", "src/music-first/premium/slogan.ts:36", "src/music-first/premium/stats.ts:84", "src/music-first/emotional/film.ts:31"],
+   "0.2": ["src/feel-every-beat-v2/scenes/stats.ts:151", "src/music-first/premium/stats.ts:190"],
+   "0.22": ["src/feel-every-beat-v2/scenes/stats.ts:120", "src/music-first/premium/stats.ts:159", "src/music-first/emotional/film.ts:52"],
+   "0.26": ["src/music-first/emotional/film.ts:52"]
+  }
+ },
+ "push": {
+  "status": "engine",
+  "source": "reusable-core/animation/keyframes.ts",
+  "defaultSeconds": 0.11,
+  "use": "adds to a speed, never to a position: the movement breathes with the drum and does not jump"
+ },
+ "camera": {
+  "status": "engine",
+  "source": "reusable-core/camera/rig.ts",
+  "rig": {
+   "hz": 480,
+   "lead": 60,
+   "smoothing": [13, 11, 9],
+   "tau": 0.045
+  },
+  "smoothingSeconds": 0.144,
+  "ride": {
+   "ahead": 215,
+   "above": 6,
+   "dist": 1010,
+   "yaw": -46,
+   "pitch": 13,
+   "roll": -4,
+   "lens": 52,
+   "edge": 3
+  },
+  "nudge": {
+   "formula": "size x e^(1-x), x = (t - at) / tau",
+   "tau": 0.045,
+   "observed": {
+    "v2": {
+     "min": -7,
+     "max": 20,
+     "n": 5
+    },
+    "premium": {
+     "min": -14,
+     "max": 22,
+     "n": 17
+    },
+    "emotional": {
+     "min": -16,
+     "max": 30,
+     "n": 19
+    }
+   },
+   "sign": "positive pushes the lens away, negative pulls it in"
+  },
+  "observed": {
+   "status": "observed",
+   "channels": {
+    "dist": {
+     "min": 392,
+     "max": 2140,
+     "n": 65
+    },
+    "pitch": {
+     "min": -13,
+     "max": 61,
+     "n": 33
+    },
+    "yaw": {
+     "min": -80,
+     "max": 33,
+     "n": 41
+    },
+    "roll": {
+     "min": -5,
+     "max": 2,
+     "n": 8
+    },
+    "lens": {
+     "min": 20,
+     "max": 96,
+     "n": 34
+    },
+    "edge": {
+     "min": 0,
+     "max": 4,
+     "n": 19
+    }
+   },
+   "movesThatOverlapAnEarlierOne": {
+    "v2": "18 of 24",
+    "premium": "18 of 24",
+    "emotional": "12 of 19"
+   },
+   "secondsByEase": {
+    "glide": {
+     "min": 0.4,
+     "max": 1.3,
+     "n": 3
+    },
+    "inOut": {
+     "min": 0.5,
+     "max": 1.936,
+     "n": 30
+    },
+    "whip": {
+     "min": 0.423,
+     "max": 0.86,
+     "n": 11
+    },
+    "heavy": {
+     "min": 0.66,
+     "max": 0.842,
+     "n": 4
+    },
+    "in": {
+     "min": 0.16,
+     "max": 0.18,
+     "n": 3
+    },
+    "out": {
+     "min": 0.16,
+     "max": 2.79,
+     "n": 6
+    },
+    "pull": {
+     "min": 0.777,
+     "max": 0.84,
+     "n": 2
+    },
+    "inOutSoft": {
+     "min": 0.771,
+     "max": 1.7,
+     "n": 6
+    },
+    "linear": {
+     "min": 0.01,
+     "max": 3.7,
+     "n": 4
+    }
+   }
+  }
+ },
+ "depthOfField": {
+  "status": "observed",
+  "lensRadius": {
+   "min": 20,
+   "max": 96,
+   "n": 34
+  },
+  "extraEdgeSoftnessPx": {
+   "min": 0,
+   "max": 4,
+   "n": 19
+  },
+  "reading": "24 to 34 for reading interface flat on, 40 to 60 for travelling, 70 to 96 only while something passes"
+ },
+ "lighting": {
+  "status": "engine",
+  "source": "reusable-core/lighting/lights.ts",
+  "key": {
+   "offset": [-60, 120],
+   "follow": 0.4
+  },
+  "softBox": {
+   "shape": [0.92, 0.5, 0.3],
+   "colorLinear": [0.05898, 0.06083, 0.06336]
+  },
+  "lamp": {
+   "lift": 34,
+   "reachFlying": 120,
+   "reachButton": 84,
+   "reachBar": 118
+  },
+  "press": {
+   "before": 0.03,
+   "tail": 0.16,
+   "floor": 0.25
+  },
+  "overhead": "#5B5E63",
+  "reflection": "#8E9298",
+  "keyframes": "scenes/<film>.json, light"
+ },
+ "ripples": {
+  "status": "engine",
+  "source": "reusable-core/effects/ripples.ts",
+  "rings": [
+   {
+    "delay": 0,
+    "reach": 1.5,
+    "brightness": 0.5,
+    "lean": 0.7
+   },
+   {
+    "delay": 0.055,
+    "reach": 0.95,
+    "brightness": 0.24,
+    "lean": 2.6
+   }
+  ]
+ },
+ "typography": {
+  "status": "observed",
+  "byWeight": {
+   "500": {
+    "sizes": [26, 28, 30, 32, 34, 38, 40],
+    "tracking": [0]
+   },
+   "590": {
+    "sizes": [176],
+    "tracking": [0]
+   },
+   "600": {
+    "sizes": [34, 35.86776859504131, 36, 57, 64, 76, 116],
+    "tracking": [-0.022, -0.014, -0.01, 0]
+   },
+   "700": {
+    "sizes": [70.03395585738538, 84, 104],
+    "tracking": [-0.028]
+   },
+   "750": {
+    "sizes": [192],
+    "tracking": [-0.035]
+   }
+  },
+  "writeOn": {
+   "open": 0.5,
+   "heatTail": 0.085,
+   "blurIn": 5,
+   "blurOut": 10,
+   "zIn": 34,
+   "zOut": 60,
+   "slide": 10,
+   "glow": 0.34,
+   "rimWriting": 0.95,
+   "rimResting": 0.8,
+   "letGo": 0.13
+  },
+  "atlas": {
+   "pad": 0.14,
+   "up": 1.02,
+   "down": 0.36,
+   "iconPx": 420
+  }
+ },
+ "carousel": {
+  "status": "engine",
+  "source": "reusable-core/ui/carousel.ts",
+  "glide": "1 - (1 - x^1.9)^2.6"
+ },
+ "waveform": {
+  "status": "engine",
+  "source": "reusable-core/ui/waveform.ts, music-analysis/songClock.ts",
+  "leadInBars": 16,
+  "colors": {
+   "quiet": [0.04519, 0.05127, 0.05613],
+   "airy": [0.17144, 0.18782, 0.19807],
+   "past": [0.06848, 0.07619, 0.08022],
+   "far": [0.01161, 0.01298, 0.01444],
+   "farFoot": [0.00368, 0.00402, 0.00439],
+   "stroke": [0.06301, 0.07036, 0.07619],
+   "strokeFoot": [0.02315, 0.02624, 0.02843]
+  }
+ },
+ "audio": {
+  "status": "engine",
+  "sampleRate": 48000,
+  "rooms": {
+   "made for the film (V2)": {
+    "near": [0.34, 0.8, 21, 0.003],
+    "far": [1.7, 0.5, 9, 0.02],
+    "nearHp": 180,
+    "farHp": 260,
+    "nearGain": 0.55,
+    "farGain": 0.5
+   },
+   "over a finished recording": {
+    "near": [0.3, 0.8, 21, 0.003],
+    "far": [1.15, 0.5, 9, 0.016],
+    "nearHp": 180,
+    "farHp": 280,
+    "nearGain": 0.55,
+    "farGain": 0.5
+   }
+  },
+  "glassPartials": {
+   "PANE": [
+    [1, 1, 0.075],
+    [2.32, 0.42, 0.042],
+    [4.25, 0.16, 0.02],
+    [0.51, 0.22, 0.05]
+   ],
+   "TUNED": [
+    [1, 1, 0.075],
+    [2.0, 0.34, 0.042],
+    [4.25, 0.1, 0.02],
+    [0.5, 0.22, 0.05]
+   ]
+  },
+  "lockContactAt": 0.03,
+  "modules": {
+   "dsp.py": {
+    "bp": {
+     "does": null,
+     "defaults": {
+      "o": 2
+     },
+     "line": 52
+    },
+    "bus": {
+     "does": null,
+     "defaults": {
+      "seconds": 20.0
+     },
+     "line": 22
+    },
+    "conv": {
+     "does": null,
+     "defaults": {},
+     "line": 101
+    },
+    "db": {
+     "does": null,
+     "defaults": {},
+     "line": 20
+    },
+    "drive": {
+     "does": null,
+     "defaults": {},
+     "line": 53
+    },
+    "fade": {
+     "does": null,
+     "defaults": {
+      "a": 0.001,
+      "r": 0.004
+     },
+     "line": 42
+    },
+    "filt": {
+     "does": null,
+     "defaults": {
+      "order": 2
+     },
+     "line": 48
+    },
+    "hp": {
+     "does": null,
+     "defaults": {
+      "o": 2
+     },
+     "line": 51
+    },
+    "lerp": {
+     "does": null,
+     "defaults": {},
+     "line": 23
+    },
+    "lp": {
+     "does": null,
+     "defaults": {
+      "o": 2
+     },
+     "line": 50
+    },
+    "make_ir": {
+     "does": null,
+     "defaults": {
+      "d": 1.7,
+      "bright": 1.0,
+      "seed": 9,
+      "pre": 0.012
+     },
+     "line": 89
+    },
+    "midi": {
+     "does": null,
+     "defaults": {},
+     "line": 19
+    },
+    "noise_band": {
+     "does": "White noise through a moving log-Gaussian band. fc in Hz, bw in octaves, as point lists.",
+     "defaults": {
+      "stereo": true,
+      "n": 1024
+     },
+     "line": 60
+    },
+    "pan": {
+     "does": "Equal-power pan; p is a number or an array in -1..1. Stereo input is balanced.",
+     "defaults": {},
+     "line": 28
+    },
+    "pingpong": {
+     "does": null,
+     "defaults": {
+      "fb": 0.42,
+      "taps": 6,
+      "lo": 350,
+      "hi": 5200
+     },
+     "line": 103
+    },
+    "pluck": {
+     "does": null,
+     "defaults": {
+      "d": 0.55,
+      "idx": 2.2
+     },
+     "line": 111
+    },
+    "put": {
+     "does": null,
+     "defaults": {
+      "g": 1.0,
+      "p": 0.0
+     },
+     "line": 35
+    },
+    "saw_stack": {
+     "does": "Band-limited detuned saws, built additively so the filter can move without artefacts.",
+     "defaults": {
+      "det": 0.09,
+      "voices": 5,
+      "spread": 0.8,
+      "seed": 1,
+      "hmax": 26
+     },
+     "line": 75
+    },
+    "seed": {
+     "does": "Every sound draws its noise from one generator, in order. Same seed and same order: the same samples, bit for bit.",
+     "defaults": {},
+     "line": 15
+    },
+    "sine": {
+     "does": "f: number (needs d) or per-sample frequency array.",
+     "defaults": {
+      "d": null,
+      "ph": 0.0
+     },
+     "line": 55
+    },
+    "smooth": {
+     "does": null,
+     "defaults": {},
+     "line": 25
+    },
+    "tt": {
+     "does": null,
+     "defaults": {},
+     "line": 21
+    }
+   },
+   "palette.py": {
+    "air": {
+     "does": "Filtered air. Loudness and colour both follow a velocity curve measured from the picture.",
+     "defaults": {
+      "v": 1.0,
+      "p": null,
+      "bw": 0.75,
+      "power": 1.5
+     },
+     "line": 48
+    },
+    "bloom": {
+     "does": "No attack of its own: the song's kick strikes, and this is the size of the room it strikes in. In tune and in phase with the bass.",
+     "defaults": {
+      "v": 1.0,
+      "f": 55.0,
+      "phase": 0.0,
+      "rise": 0.045,
+      "c": 0.2,
+      "d": 0.9
+     },
+     "line": 73
+    },
+    "body": {
+     "does": "The muted low-mid weight under a contact. Pitch falls once, fast, and is gone.",
+     "defaults": {
+      "v": 1.0,
+      "f": 150,
+      "c": 0.018,
+      "d": 0.12
+     },
+     "line": 29
+    },
+    "brush": {
+     "does": "Soft bristles: wide, and slower than a hit.",
+     "defaults": {
+      "v": 1.0,
+      "lo": 900,
+      "hi": 4200,
+      "d": 0.22
+     },
+     "line": 108
+    },
+    "contact": {
+     "does": "Two surfaces meeting: a couple of milliseconds of filtered noise through a small, dull, inharmonic body.",
+     "defaults": {
+      "v": 1.0,
+      "hard": 1.0,
+      "d": 0.05
+     },
+     "line": 23
+    },
+    "dust": {
+     "does": null,
+     "defaults": {
+      "v": 1.0
+     },
+     "line": 34
+    },
+    "felt": {
+     "does": "A piano key with felt on the hammer: no edge, a warm body, and an end that is damped rather than cut.",
+     "defaults": {
+      "v": 1.0,
+      "ring": 0.55,
+      "soft": 1.0,
+      "d": 1.8,
+      "spread": 0.006
+     },
+     "line": 94
+    },
+    "glass": {
+     "does": "A small damped pane, touched. High partials leave first. PANE is slightly out of tune and belongs to no key; TUNED sits inside a chord.",
+     "defaults": {
+      "v": 1.0,
+      "f": 1720,
+      "d": 0.34,
+      "partials": [
+       [1, 1, 0.075],
+       [2.32, 0.42, 0.042],
+       [4.25, 0.16, 0.02],
+       [0.51, 0.22, 0.05]
+      ]
+     },
+     "line": 44
+    },
+    "grit": {
+     "does": "Friction as many small events; how many depends on how fast the thing is moving.",
+     "defaults": {
+      "v": 1.0,
+      "p": null,
+      "lo": 1500
+     },
+     "line": 54
+    },
+    "haptic": {
+     "does": null,
+     "defaults": {
+      "v": 1.0,
+      "f": 68,
+      "c": 0.045,
+      "d": 0.26
+     },
+     "line": 32
+    },
+    "hz": {
+     "does": "Frequency of a note: hz('A2'). A number is passed through, so every pitch argument takes either.",
+     "defaults": {},
+     "line": 15
+    },
+    "impact": {
+     "does": null,
+     "defaults": {
+      "v": 1.0,
+      "f0": 74,
+      "f1": 43,
+      "d": 0.9,
+      "c": 0.21
+     },
+     "line": 63
+    },
+    "knock": {
+     "does": null,
+     "defaults": {
+      "v": 1.0,
+      "lo": 170,
+      "hi": 900,
+      "c": 0.02
+     },
+     "line": 65
+    },
+    "lock": {
+     "does": "Magnetic: a breath of friction pulled in, one firm contact, a tiny settling.",
+     "defaults": {
+      "v": 1.0,
+      "f": 140,
+      "gap": 0.024
+     },
+     "line": 36
+    },
+    "nz": {
+     "does": null,
+     "defaults": {},
+     "line": 20
+    },
+    "rim": {
+     "does": "A fingertip going round the edge of a glass: it only exists while the finger moves.",
+     "defaults": {
+      "v": 1.0,
+      "swell": 2.4
+     },
+     "line": 104
+    },
+    "skin": {
+     "does": "A drum tuned to the chord: the pitch falls onto its note within a few milliseconds and stays there.",
+     "defaults": {
+      "v": 1.0,
+      "f": 110.0,
+      "drop": 0.55,
+      "c": 0.14,
+      "d": 0.7
+     },
+     "line": 69
+    },
+    "snap": {
+     "does": "Hands more than a snare: three soft edges and a short dry tail.",
+     "defaults": {
+      "v": 1.0,
+      "lo": 1100,
+      "hi": 5200,
+      "c": 0.045,
+      "spread": [0, 0.007, 0.0135]
+     },
+     "line": 76
+    },
+    "string": {
+     "does": "A muted guitar string, plucked close to the bridge: partials that die quickly from the top down.",
+     "defaults": {
+      "v": 1.0,
+      "ring": 0.3,
+      "bright": 1.0,
+      "d": 1.1,
+      "strum": 0.004
+     },
+     "line": 85
+    },
+    "vary": {
+     "does": null,
+     "defaults": {
+      "a": 0.12
+     },
+     "line": 21
+    },
+    "warm": {
+     "does": "A quiet chord voice for a last name. m: midi note.",
+     "defaults": {
+      "soft": 0.012
+     },
+     "line": 113
+    }
+   },
+   "mix.py": {
+    "centre_low": {
+     "does": "Everything below f in mono.",
+     "defaults": {
+      "f": 130
+     },
+     "line": 40
+    },
+    "duck": {
+     "does": "Music you made yourself leans back a little under the larger gestures: at most 3 dB. Never use it on somebody else's recording.",
+     "defaults": {
+      "most": 3.0,
+      "threshold": 0.14,
+      "attack": 0.003,
+      "release": 0.14
+     },
+     "line": 37
+    },
+    "follow": {
+     "does": null,
+     "defaults": {},
+     "line": 33
+    },
+    "limiter": {
+     "does": "Gain curve that keeps the true peak (4 x oversampled) under ceil. Returns the gain, so it can be applied to every stem.",
+     "defaults": {
+      "look": 0.004,
+      "release": 0.09
+     },
+     "line": 50
+    },
+    "loudness_at": {
+     "does": "Weighted level in the 120 ms after a moment: how a hit compares with the song it lands in.",
+     "defaults": {
+      "d": 0.12
+     },
+     "line": 79
+    },
+    "lufs": {
+     "does": "Integrated loudness: K weighting, 400 ms blocks, both gates (ITU-R BS.1770).",
+     "defaults": {},
+     "line": 43
+    },
+    "make_room": {
+     "does": "A finished recording is not touched. Where the two together would be too loud, the effects give way for a few milliseconds. Returns fx, gain curve.",
+     "defaults": {
+      "ceiling": -1.2,
+      "look": 0.0025,
+      "release": 0.03
+     },
+     "line": 68
+    },
+    "master": {
+     "does": "Original music and effects under one shared mastering gain, so music + effects = mix, sample for sample. Returns music, fx, info.",
+     "defaults": {
+      "target": -13.2,
+      "ceiling": -1.4,
+      "fx_gain": 0.8,
+      "low_cut": 26,
+      "start": [0, 0.03],
+      "end": null
+     },
+     "line": 59
+    },
+    "phase_of": {
+     "does": "Where the recording's own bass is in its cycle at time t. Give it to bloom(), and the added weight can never cancel the song's.",
+     "defaults": {
+      "a": 0.04,
+      "b": 0.26
+     },
+     "line": 76
+    },
+    "read": {
+     "does": "Any PCM or float WAV at 48 kHz, as float stereo.",
+     "defaults": {},
+     "line": 85
+    },
+    "true_peak": {
+     "does": null,
+     "defaults": {},
+     "line": 57
+    },
+    "write": {
+     "does": "24-bit steps in a 32-bit WAV, as every approved stem was written.",
+     "defaults": {},
+     "line": 89
+    },
+    "write24": {
+     "does": "A true 24-bit WAV, for a sound library.",
+     "defaults": {},
+     "line": 92
+    }
+   },
+   "headline.py": {
+    "breath_curves": {
+     "does": "The points of the gain and the low-pass, in absolute time.",
+     "defaults": {},
+     "line": 85
+    },
+    "breeze": {
+     "does": "The light crossing the word: a breath of filtered air that follows its measured speed.",
+     "defaults": {},
+     "line": 67
+    },
+    "gather": {
+     "does": "Tiny clicks while things find their places. marks: 0..1, left to right, one per stroke. They finish before the first word: the gap is part of the hit.",
+     "defaults": {},
+     "line": 72
+    },
+    "hold_breath": {
+     "does": "Original music only: it closes, stops completely for a moment, and is fully open again on the first word. A recording somebody else made is never treated like this.",
+     "defaults": {},
+     "line": 89
+    },
+    "load": {
+     "does": null,
+     "defaults": {},
+     "line": 21
+    },
+    "pen": {
+     "does": "Speed and stereo place of a light that crosses one word per hit, setting off lead seconds before it as in the film. spans: where each word lies, -1 left to 1 right. Use the picture's own curves instead when you have them.",
+     "defaults": {
+      "hop": 0.23,
+      "bezier": [0.36, 0, 0.22, 1],
+      "lead": 0.02
+     },
+     "line": 38
+    },
+    "play": {
+     "does": null,
+     "defaults": {
+      "strength": 1.0,
+      "song": null,
+      "extra": 0.0
+     },
+     "line": 46
+    },
+    "shift": {
+     "does": "Moves a note name, a frequency or a list of either.",
+     "defaults": {},
+     "line": 25
+    },
+    "strike": {
+     "does": "words: one time per word, on the drum. stop: the full stop. song: the recording, so added low notes line up with its bass.",
+     "defaults": {
+      "song": null,
+      "vel": null,
+      "place": null
+     },
+     "line": 54
+    },
+    "sweep_lp": {
+     "does": "Linear-phase moving low-pass. Origin: scripts/feel-every-beat-v2/music.py, verbatim.",
+     "defaults": {},
+     "line": 78
+    },
+    "transpose": {
+     "does": "Only layers marked tonal move. The contact and the knock are material, not pitch: they stay, so the hit keeps its touch in any key.",
+     "defaults": {},
+     "line": 30
+    }
+   },
+   "whoosh.py": {
+    "refine": {
+     "does": "approved: 24-bit integers (n, 2). stems: {id: float samples}, each already mastered like the approved mix.",
+     "defaults": {
+      "locked": null
+     },
+     "line": 15
+    }
+   }
+  },
+  "headlinePresets": {
+   "headline-emotional": "presets/headline-emotional.json",
+   "headline-original": "presets/headline-original.json",
+   "headline-premium": "presets/headline-premium.json",
+   "whoosh-polish": "presets/whoosh-polish.json"
+  },
+  "finish": {
+   "V2": {
+    "targetLufs": -13.2,
+    "ceilingDbtp": -1.4,
+    "effectsGain": 0.8,
+    "lowCutHz": 26,
+    "monoBelowHz": 130,
+    "duckMostDb": 3.0
+   },
+   "songFilms": {
+    "ceilingDbtp": -1.2,
+    "songChanged": false,
+    "effectsGiveWay": {
+     "look": 0.0025,
+     "release": 0.03
+    }
+   }
+  },
+  "measured": {
+   "source": "tools/measure_hits.py on the approved stems",
+   "order": "one entry for each word, then the full stop",
+   "original": [
+    {
+     "at": 14.0,
+     "touchMs": 0.6,
+     "weightMs": 8.8,
+     "ringDb": -14.1,
+     "lowDb": -1.4,
+     "liftLu": 3.7
+    },
+    {
+     "at": 14.375,
+     "touchMs": 0.9,
+     "weightMs": 51.6,
+     "ringDb": -17.0,
+     "lowDb": -5.7,
+     "liftLu": 1.0
+    },
+    {
+     "at": 14.75,
+     "touchMs": 0.6,
+     "weightMs": 18.4,
+     "ringDb": -18.0,
+     "lowDb": -5.3,
+     "liftLu": 2.0
+    },
+    {
+     "at": 15.0,
+     "touchMs": 0.9,
+     "weightMs": -19.1,
+     "ringDb": -8.9,
+     "lowDb": -4.4,
+     "liftLu": 0.2
+    }
+   ],
+   "premium": [
+    {
+     "at": 13.717,
+     "touchMs": 0.2,
+     "weightMs": 51.0,
+     "ringDb": -13.7,
+     "lowDb": 0.2,
+     "liftLu": 2.9
+    },
+    {
+     "at": 14.146,
+     "touchMs": 0.3,
+     "weightMs": 47.9,
+     "ringDb": -10.5,
+     "lowDb": -1.6,
+     "liftLu": 1.8
+    },
+    {
+     "at": 14.574,
+     "touchMs": 0.9,
+     "weightMs": 104.0,
+     "ringDb": -11.3,
+     "lowDb": 2.2,
+     "liftLu": 2.9
+    },
+    {
+     "at": 15.146,
+     "touchMs": 0.4,
+     "weightMs": 12.7,
+     "ringDb": -8.0,
+     "lowDb": -8.2,
+     "liftLu": 0.1
+    }
+   ],
+   "emotional": [
+    {
+     "at": 16.571,
+     "touchMs": 1.0,
+     "weightMs": 54.0,
+     "ringDb": -10.0,
+     "lowDb": -0.3,
+     "liftLu": 2.8
+    },
+    {
+     "at": 17.0,
+     "touchMs": 1.0,
+     "weightMs": 45.8,
+     "ringDb": -11.2,
+     "lowDb": -2.0,
+     "liftLu": 1.4
+    },
+    {
+     "at": 17.428,
+     "touchMs": 0.9,
+     "weightMs": 53.4,
+     "ringDb": -8.6,
+     "lowDb": -0.3,
+     "liftLu": 2.5
+    },
+    {
+     "at": 18.0,
+     "touchMs": 0.9,
+     "weightMs": -15.5,
+     "ringDb": -3.5,
+     "lowDb": -3.6,
+     "liftLu": 0.3
+    }
+   ]
+  }
+ }
+}

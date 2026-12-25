@@ -1,0 +1,23 @@
+{
+  "name": "cinematic-ui-motion-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brand-independent WebGL2 motion engine for Remotion, with specimens of each capability",
+  "engines": { "node": "^20.19.0 || ^22.13.0 || >=24" },
+  "scripts": {
+    "dev": "remotion studio",
+    "check": "tsc",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  }
+}

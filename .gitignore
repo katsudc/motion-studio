@@ -1,0 +1,11 @@
+.env*
+node_modules/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.zip
+out/

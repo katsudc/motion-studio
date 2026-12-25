@@ -1,0 +1,398 @@
+{
+ "name": "Music first, premium: a kit tuned to A",
+ "origin": "scripts/music-first/score_premium.py, bar 6",
+ "rooms": "ROOMS_SONG",
+ "character": "The same three gestures played with the song. The falling sine is gone, because the song's own kick is there: a skin tuned to the chord and a soft swell in phase with the bass give the weight instead.",
+ "timing": {
+  "bpm": 105,
+  "film": "bar 6, first beat",
+  "sixteenths": [
+   0,
+   3,
+   6
+  ],
+  "stopSixteenth": 10,
+  "sixteenthSeconds": 0.142857,
+  "key": "A"
+ },
+ "words": [
+  {
+   "word": "FEEL",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.52,
+      "f": "A1",
+      "rise": 0.05,
+      "c": 0.22
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.42,
+      "f": "A2",
+      "drop": 0.5,
+      "c": 0.09
+     },
+     "pan": -0.08,
+     "near": 0.15,
+     "far": 0.02,
+     "group": "words",
+     "tonal": true,
+     "name": "FEEL"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.48,
+      "lo": 160,
+      "hi": 1000,
+      "c": 0.024
+     },
+     "pan": -0.1,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.52,
+      "hard": 1.05,
+      "d": 0.06
+     },
+     "pan": -0.15,
+     "near": 0.2,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "string",
+     "args": {
+      "notes": [
+       "A2",
+       "E3",
+       "A3"
+      ],
+      "v": 0.17,
+      "ring": 0.13,
+      "bright": 0.8
+     },
+     "pan": 0,
+     "near": 0.2,
+     "far": 0.1,
+     "group": "words",
+     "tonal": true
+    }
+   ],
+   "air": {
+    "from": 0.0,
+    "to": 0.26,
+    "gateFrom": 0.0,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3200,
+    "v": 0.1,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.08,
+    "group": "air"
+   }
+  },
+  {
+   "word": "EVERY",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.26,
+      "f": "A1",
+      "rise": 0.04,
+      "c": 0.12
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.5,
+      "f": "E3",
+      "drop": 0.45,
+      "c": 0.07
+     },
+     "pan": 0.06,
+     "near": 0.14,
+     "far": 0.02,
+     "group": "words",
+     "tonal": true,
+     "name": "EVERY"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.36,
+      "lo": 230,
+      "hi": 1400,
+      "c": 0.015
+     },
+     "pan": 0,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.38,
+      "hard": 0.85,
+      "d": 0.05
+     },
+     "pan": 0.02,
+     "near": 0.2,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "snap",
+     "args": {
+      "v": 0.11
+     },
+     "pan": 0.1,
+     "near": 0.2,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "string",
+     "args": {
+      "notes": [
+       "E3",
+       "A3",
+       "D4"
+      ],
+      "v": 0.14,
+      "ring": 0.11,
+      "bright": 0.8
+     },
+     "pan": 0.05,
+     "near": 0.2,
+     "far": 0.1,
+     "group": "words",
+     "tonal": true
+    }
+   ],
+   "air": {
+    "from": 0.0,
+    "to": 0.26,
+    "gateFrom": 0.0,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3200,
+    "v": 0.1,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.08,
+    "group": "air"
+   }
+  },
+  {
+   "word": "BEAT",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.54,
+      "f": "A1",
+      "rise": 0.05,
+      "c": 0.26
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.44,
+      "f": "A2",
+      "drop": 0.55,
+      "c": 0.1
+     },
+     "pan": 0.08,
+     "near": 0.15,
+     "far": 0.02,
+     "group": "words",
+     "tonal": true,
+     "name": "BEAT"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.44,
+      "lo": 190,
+      "hi": 900,
+      "c": 0.02
+     },
+     "pan": 0.1,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.46,
+      "hard": 0.95,
+      "d": 0.06
+     },
+     "pan": 0.15,
+     "near": 0.2,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "snap",
+     "args": {
+      "v": 0.2
+     },
+     "pan": 0.05,
+     "near": 0.22,
+     "far": 0.07,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "string",
+     "args": {
+      "notes": [
+       "A2",
+       "E3",
+       "C#4"
+      ],
+      "v": 0.19,
+      "ring": 0.19,
+      "bright": 0.8
+     },
+     "pan": 0.05,
+     "near": 0.2,
+     "far": 0.12,
+     "group": "words",
+     "tonal": true
+    }
+   ],
+   "air": {
+    "from": 0.0,
+    "to": 0.26,
+    "gateFrom": 0.0,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3200,
+    "v": 0.1,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.08,
+    "group": "air"
+   }
+  }
+ ],
+ "stop": {
+  "layers": [
+   {
+    "fn": "contact",
+    "args": {
+     "v": 0.3,
+     "hard": 1.25
+    },
+    "pan": 0.4,
+    "near": 0.18,
+    "far": 0.06,
+    "group": "words",
+    "tonal": false,
+    "name": "full stop"
+   },
+   {
+    "fn": "body",
+    "args": {
+     "v": 0.22,
+     "f": "A2",
+     "c": 0.02
+    },
+    "pan": 0.25,
+    "near": 0.12,
+    "far": 0.04,
+    "group": "words",
+    "tonal": true
+   },
+   {
+    "fn": "string",
+    "args": {
+     "notes": [
+      "C#5",
+      "E5"
+     ],
+     "v": 0.085,
+     "ring": 0.28,
+     "bright": 0.9
+    },
+    "pan": 0.35,
+    "near": 0.1,
+    "far": 0.3,
+    "group": "words",
+    "tonal": true
+   }
+  ]
+ },
+ "gather": {
+  "v": 0.075,
+  "spread": 0.25,
+  "rise": [
+   0.5,
+   0.7
+  ],
+  "hard": [
+   0.8,
+   1.3
+  ],
+  "d": 0.03,
+  "endBefore": 0.02686,
+  "offset": -0.3,
+  "over": 0.26,
+  "near": 0.2,
+  "far": 0.04
+ },
+ "music": null,
+ "groupGainDb": {
+  "words": 1,
+  "low": -1,
+  "air": -3
+ },
+ "master": {
+  "fxGain": 1.0,
+  "ceilingDb": -1.2,
+  "song": "never touched: the effects give way (mix.make_room)"
+ },
+ "airLast": true
+}

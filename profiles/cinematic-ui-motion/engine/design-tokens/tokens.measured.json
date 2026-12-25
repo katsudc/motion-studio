@@ -1,0 +1,104 @@
+{
+ "original": [
+  {
+   "at": 14.0,
+   "touchMs": 0.6,
+   "weightMs": 8.8,
+   "ringDb": -14.1,
+   "lowDb": -1.4,
+   "liftLu": 3.7
+  },
+  {
+   "at": 14.375,
+   "touchMs": 0.9,
+   "weightMs": 51.6,
+   "ringDb": -17.0,
+   "lowDb": -5.7,
+   "liftLu": 1.0
+  },
+  {
+   "at": 14.75,
+   "touchMs": 0.6,
+   "weightMs": 18.4,
+   "ringDb": -18.0,
+   "lowDb": -5.3,
+   "liftLu": 2.0
+  },
+  {
+   "at": 15.0,
+   "touchMs": 0.9,
+   "weightMs": -19.1,
+   "ringDb": -8.9,
+   "lowDb": -4.4,
+   "liftLu": 0.2
+  }
+ ],
+ "premium": [
+  {
+   "at": 13.717,
+   "touchMs": 0.2,
+   "weightMs": 51.0,
+   "ringDb": -13.7,
+   "lowDb": 0.2,
+   "liftLu": 2.9
+  },
+  {
+   "at": 14.146,
+   "touchMs": 0.3,
+   "weightMs": 47.9,
+   "ringDb": -10.5,
+   "lowDb": -1.6,
+   "liftLu": 1.8
+  },
+  {
+   "at": 14.574,
+   "touchMs": 0.9,
+   "weightMs": 104.0,
+   "ringDb": -11.3,
+   "lowDb": 2.2,
+   "liftLu": 2.9
+  },
+  {
+   "at": 15.146,
+   "touchMs": 0.4,
+   "weightMs": 12.7,
+   "ringDb": -8.0,
+   "lowDb": -8.2,
+   "liftLu": 0.1
+  }
+ ],
+ "emotional": [
+  {
+   "at": 16.571,
+   "touchMs": 1.0,
+   "weightMs": 54.0,
+   "ringDb": -10.0,
+   "lowDb": -0.3,
+   "liftLu": 2.8
+  },
+  {
+   "at": 17.0,
+   "touchMs": 1.0,
+   "weightMs": 45.8,
+   "ringDb": -11.2,
+   "lowDb": -2.0,
+   "liftLu": 1.4
+  },
+  {
+   "at": 17.428,
+   "touchMs": 0.9,
+   "weightMs": 53.4,
+   "ringDb": -8.6,
+   "lowDb": -0.3,
+   "liftLu": 2.5
+  },
+  {
+   "at": 18.0,
+   "touchMs": 0.9,
+   "weightMs": -15.5,
+   "ringDb": -3.5,
+   "lowDb": -3.6,
+   "liftLu": 0.3
+  }
+ ]
+}

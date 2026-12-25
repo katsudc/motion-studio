@@ -1,0 +1,22 @@
+name: Checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python tools/test_plan.py
+      - run: python profiles/motion-sfx/scripts/test_sfx.py
+      - run: python profiles/motion-sfx/scripts/sfx.py verify
+      - run: node tools/check-motion.mjs
+      - run: python tools/studio.py verify

@@ -1,0 +1,91 @@
+{
+ "$about": "Identity of the unofficial Spotify films. Nothing in this file may be used for another brand; nothing in reusable-core refers to it. Give theme to makeTheme() only to rebuild the originals. Spotify's name, symbol and green belong to Spotify.",
+ "theme": {
+  "accent": "#1ED760",
+  "soft": "#8DF7B4",
+  "hot": "#E4FFEE",
+  "deep": "#0B5C2A",
+  "foot": "#07421D",
+  "ink": "#F5F5F7",
+  "silver": "#D5D8D8",
+  "grey": "#A0A3A6",
+  "dim": "#66696C",
+  "faint": "#36383A",
+  "bar": "#393B3D",
+  "panel": "#1B1C1D",
+  "card": "#161718",
+  "glass": "#0A0B0C",
+  "black": "#000000",
+  "light": "#17D158",
+  "accentFoot": "#17B64E"
+ },
+ "themeSource": "src/feel-every-beat-v2/world.ts (C, glow), scenes/shelf.ts (accentFoot)",
+ "originalNames": {
+  "accent": "green",
+  "soft": "mint",
+  "hot": "hot",
+  "deep": "deep",
+  "foot": "foot",
+  "ink": "white",
+  "silver": "silver",
+  "grey": "grey",
+  "dim": "dim",
+  "faint": "faint",
+  "bar": "bar",
+  "panel": "panel",
+  "card": "card",
+  "glass": "glass",
+  "black": "black"
+ },
+ "confirmButtonFoot": "#1AC655",
+ "logoFoot": "#1AC655",
+ "wordmarkFoot": "#E9EBEC",
+ "colourRule": "Interface is neutral. Green only for what is active, selected or moving.",
+ "type": {
+  "interface": {
+   "family": "Figtree",
+   "file": "public/feel-every-beat-v2/figtree.woff2",
+   "licence": "SIL OFL 1.1",
+   "weights": [500, 600, 700, 750]
+  },
+  "headline": {
+   "family": "Mona Sans",
+   "file": "public/feel-every-beat-v2/mona.woff2",
+   "licence": "SIL OFL 1.1, reserved font name",
+   "weight": 590,
+   "stretch": "semi-expanded (112.5 %)",
+   "size": 176,
+   "track": -0.014
+  },
+  "note": "The wordmark is set in Figtree 750. It is not Spotify's lettering."
+ },
+ "logo": {
+  "size": 168,
+  "wordmark": 192,
+  "gap": 44,
+  "track": -0.035,
+  "arcs": "src/feel-every-beat-v2/engine/icons.ts: arc1, arc2, arc3",
+  "entrance": "disc spring 5 Hz / 0.9 from 94 %, arcs wiped 45 ms apart in 0.34 s, name from behind the disc in 0.56 s (E.out)",
+  "replaceWith": "your own symbol: the engine has no logo component on purpose"
+ },
+ "words": {
+  "headline": "FEEL EVERY BEAT.",
+  "slogan": "Your sound. Your world.",
+  "name": "Spotify",
+  "labels": "scenes/<film>.json, type"
+ },
+ "storyboard": {
+  "V2": "dashboard, one bar, three metrics, shelf, player, press, flight, rail and waveform, headline, slogan button, logo",
+  "premium": "the same places on the outro of the recording",
+  "emotional": "week by night, one light, shelf, player, straight line, waveform, headline, logo",
+  "note": "Scene order, camera paths and cue times are in scenes/*.json. They are the films, not the engine."
+ },
+ "artwork": {
+  "V2": "public/feel-every-beat-v2/covers.png, original generated art",
+  "definitiveAndMusicFirst": "public/feel-every-beat-definitive/covers.png, real album covers: third party, not included"
+ },
+ "music": {
+  "V2": "original score, scripts/feel-every-beat-v2/music.py, 120 BPM, F minor resolving to A flat",
+  "musicFirst": "a commercial recording: not included. Excerpts and gains are in src/music-first/{premium,emotional}/song.json and scripts/music-first/song.py"
+ }
+}

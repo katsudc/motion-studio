@@ -1,0 +1,2 @@
+https://github.com/AatmanAJ/idea-to-app-film/tree/c11bd8bc0964d029c592e19f8f48dc9a5c27d411
+Source excerpts only; local tools are separate implementations.

@@ -1,0 +1,352 @@
+{
+ "name": "Music first, emotional: felt and skin in B minor",
+ "origin": "scripts/music-first/score_emotional.py, the line",
+ "rooms": "ROOMS_SONG",
+ "character": "The softest of the three. Felted keys and a darker contact replace string and snap; the middle word almost disappears under the voice on purpose.",
+ "timing": {
+  "bpm": 105,
+  "film": "bar 7, first beat",
+  "sixteenths": [
+   0,
+   3,
+   6
+  ],
+  "stopSixteenth": 10,
+  "sixteenthSeconds": 0.142857,
+  "key": "B minor"
+ },
+ "words": [
+  {
+   "word": "FEEL",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.42,
+      "f": "B1",
+      "rise": 0.05,
+      "c": 0.24
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.46,
+      "f": "B2",
+      "drop": 0.45,
+      "c": 0.1
+     },
+     "pan": -0.05,
+     "near": 0.18,
+     "far": 0.04,
+     "group": "words",
+     "tonal": true,
+     "name": "FEEL"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.46,
+      "lo": 150,
+      "hi": 760,
+      "c": 0.028
+     },
+     "pan": -0.1,
+     "near": 0.24,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.36,
+      "hard": 0.8,
+      "d": 0.06
+     },
+     "pan": -0.12,
+     "near": 0.22,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "felt",
+     "args": {
+      "notes": [
+       "B2",
+       "F#3",
+       "B3"
+      ],
+      "v": 0.17,
+      "ring": 0.2
+     },
+     "pan": 0,
+     "near": 0.2,
+     "far": 0.2,
+     "group": "words",
+     "tonal": true
+    }
+   ]
+  },
+  {
+   "word": "EVERY",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.16,
+      "f": "B1",
+      "rise": 0.04,
+      "c": 0.12
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.38,
+      "f": "F#3",
+      "drop": 0.4,
+      "c": 0.07
+     },
+     "pan": 0.05,
+     "near": 0.18,
+     "far": 0.04,
+     "group": "words",
+     "tonal": true,
+     "name": "EVERY"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.34,
+      "lo": 190,
+      "hi": 900,
+      "c": 0.02
+     },
+     "pan": 0,
+     "near": 0.24,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.24,
+      "hard": 0.75,
+      "d": 0.05
+     },
+     "pan": 0.03,
+     "near": 0.22,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "felt",
+     "args": {
+      "notes": [
+       "F#3",
+       "B3",
+       "C#4"
+      ],
+      "v": 0.13,
+      "ring": 0.17
+     },
+     "pan": 0.05,
+     "near": 0.2,
+     "far": 0.2,
+     "group": "words",
+     "tonal": true
+    },
+    {
+     "fn": "brush",
+     "args": {
+      "v": 0.05
+     },
+     "pan": 0.1,
+     "near": 0.2,
+     "far": 0.08,
+     "group": "words",
+     "tonal": false
+    }
+   ]
+  },
+  {
+   "word": "BEAT",
+   "layers": [
+    {
+     "fn": "bloom",
+     "args": {
+      "v": 0.44,
+      "f": "B1",
+      "rise": 0.05,
+      "c": 0.28
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "low",
+     "tonal": true
+    },
+    {
+     "fn": "skin",
+     "args": {
+      "v": 0.44,
+      "f": "B2",
+      "drop": 0.5,
+      "c": 0.11
+     },
+     "pan": 0.05,
+     "near": 0.18,
+     "far": 0.04,
+     "group": "words",
+     "tonal": true,
+     "name": "BEAT"
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.44,
+      "lo": 170,
+      "hi": 780,
+      "c": 0.026
+     },
+     "pan": 0.08,
+     "near": 0.24,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.28,
+      "hard": 0.75,
+      "d": 0.06
+     },
+     "pan": 0.1,
+     "near": 0.22,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "felt",
+     "args": {
+      "notes": [
+       "B2",
+       "F#3",
+       "D4"
+      ],
+      "v": 0.19,
+      "ring": 0.28
+     },
+     "pan": 0.05,
+     "near": 0.2,
+     "far": 0.24,
+     "group": "words",
+     "tonal": true
+    },
+    {
+     "fn": "brush",
+     "args": {
+      "v": 0.09
+     },
+     "pan": 0.05,
+     "near": 0.22,
+     "far": 0.1,
+     "group": "words",
+     "tonal": false
+    }
+   ]
+  }
+ ],
+ "stop": {
+  "layers": [
+   {
+    "fn": "contact",
+    "args": {
+     "v": 0.2,
+     "hard": 1.0
+    },
+    "pan": 0.35,
+    "near": 0.2,
+    "far": 0.08,
+    "group": "words",
+    "tonal": false,
+    "name": "full stop"
+   },
+   {
+    "fn": "felt",
+    "args": {
+     "notes": [
+      "F#4",
+      "B4"
+     ],
+     "v": 0.085,
+     "ring": 0.32
+    },
+    "pan": 0.3,
+    "near": 0.15,
+    "far": 0.35,
+    "group": "words",
+    "tonal": true
+   },
+   {
+    "fn": "glass",
+    "args": {
+     "v": 0.05,
+     "f": "F#6",
+     "d": 0.5,
+     "partials": "TUNED"
+    },
+    "pan": 0.35,
+    "near": 0.1,
+    "far": 0.4,
+    "group": "tone",
+    "tonal": true
+   }
+  ]
+ },
+ "gather": {
+  "v": 0.055,
+  "spread": 0.25,
+  "rise": [
+   0.5,
+   0.6
+  ],
+  "hard": [
+   0.7,
+   1.1
+  ],
+  "d": 0.03,
+  "endBefore": 0.04129,
+  "offset": -0.32,
+  "over": 0.27,
+  "near": 0.22,
+  "far": 0.06
+ },
+ "music": null,
+ "groupGainDb": {
+  "words": 1,
+  "low": -1.5,
+  "tone": -3
+ },
+ "master": {
+  "fxGain": 1.0,
+  "ceilingDb": -1.2,
+  "song": "never touched: the effects give way (mix.make_room)"
+ }
+}

@@ -1,0 +1,15 @@
+# Performance edit playbook
+## Select, then compose
+Inspect the actual files, not just names. Probe duration, codec, rotation, frame rate and audio. Sample opening/middle/end, then inspect promising gestures frame by frame. Split embedded cuts. Log time ranges, usable crop, subject position, motion vector, focus, obstructions, marks and light direction. Reject near-duplicates. Keep handles either side of the action. In a wide source, reposition a 4:3 crop per shot, never stretch. A wide crowd shot is scale, not a close-up.
+## Solve the musical hinge
+Use only supplied/authorized music. Locate a phrase change in the actual file by audition or onset and band-energy inspection. Distinguish source and timeline seconds. Select a continuous excerpt around the change, leave room to resolve. For every chosen hit use one cue row:
+output frame | audio source sec | clip and in/out sec | gesture/contact | crop anchor | moving layer | SFX or silence | exit
+round((audioTime-excerptStart)*fps) gives picture contact; retain sample timing for audio. First cut live action alone. If the switch lacks impact, change the action or scale before adding effects.
+## Build a visual rhyme
+Choose a real contour or direction. At contact let it change role: a moving hand crosses a printed gutter and uncovers the next live shot, or a lens glint aligns with a stage lamp. Pick one, not both by default. Preserve screen position through the handoff. A sharp editorial freeze can peel away from the moving original; rejoin on a matching pose. Never animate the subject's body synthetically. Keep typography behind a clean edge and in front of a different plane. Use a framed crop if hair or hands chatter.
+## Speed and compositing
+Time remap via cumulative source time: t[n+1] = t[n] + speed[n]/fps. Check the last sample against available handles. For variable speed pre-render a deterministic intermediate or use frame-indexed samples; do not use instantaneous speed times absolute frame. Avoid prolonged slow motion from 30 fps files. No optical-flow ghosts or fake 60 fps claims. Inspect three frames either side of every peak. Let blur follow movement only. Preserve faces and black detail across color changes. Avoid strobing.
+## Tools
+Find installed ai-video-library via project docs or local skill paths. Inspect actual examples; shortlist one type or mask technique and record its path and purpose. Adapt to the shot; if unsuitable omit it. Convert CSS/GSAP clocks to pure frame progress or seek a paused, scoped timeline each frame. Dispose on unmount. No autoplay timers, runtime CDN or remote fonts. If missing use native Remotion equivalents and disclose. Never replace the chosen song with library music.
+## Proof
+Render the hardest change with a second of context on either side. Compare muted for eye trace and with song alone vs sparse SFX. Avoid bass doubling and automatic sweeps. Verify the encoded cut twice, once for timing and once for crop jumps, duplicate frames, alpha edges, flash and type. Show a sound-on preview before final. Report missing checks honestly.

@@ -1,0 +1,342 @@
+{
+ "name": "FEEL EVERY BEAT, original",
+ "origin": "scripts/feel-every-beat-v2/soundtrack.py section 7; music.py last two lines",
+ "rooms": "ROOMS_V2",
+ "character": "Short, tactile and heavy. Three layers start on the same sample: a falling low sine for weight, two milliseconds of noise for the touch, a filtered knock for the size of the object. Almost no room. The silence before it does half the work.",
+ "timing": {
+  "film": [
+   14.0,
+   14.375,
+   14.75
+  ],
+  "stop": 15.0,
+  "bpm": 120,
+  "sixteenths": [
+   0,
+   3,
+   6
+  ],
+  "stopSixteenth": 8,
+  "sixteenthSeconds": 0.125
+ },
+ "words": [
+  {
+   "word": "FEEL",
+   "strength": 1.0,
+   "layers": [
+    {
+     "fn": "impact",
+     "args": {
+      "v": 1.0,
+      "f0": 78,
+      "f1": 43.6,
+      "d": 0.9,
+      "c": 0.21
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "words",
+     "tonal": true,
+     "name": "FEEL"
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.55,
+      "hard": 1.05,
+      "d": 0.06
+     },
+     "pan": -0.22,
+     "near": 0.2,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.5,
+      "lo": 160,
+      "hi": 1000,
+      "c": 0.024
+     },
+     "pan": -0.11,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    }
+   ],
+   "air": {
+    "from": -0.02,
+    "to": 0.26,
+    "gateFrom": -0.02,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3600,
+    "v": 0.22,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.12
+   }
+  },
+  {
+   "word": "EVERY",
+   "strength": 0.62,
+   "layers": [
+    {
+     "fn": "impact",
+     "args": {
+      "v": 1.0,
+      "f0": 70,
+      "f1": 46,
+      "d": 0.9,
+      "c": 0.12
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "words",
+     "tonal": true,
+     "name": "EVERY"
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.55,
+      "hard": 0.85,
+      "d": 0.06
+     },
+     "pan": 0,
+     "near": 0.2,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.5,
+      "lo": 230,
+      "hi": 1400,
+      "c": 0.015
+     },
+     "pan": 0.0,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    }
+   ],
+   "air": {
+    "from": -0.02,
+    "to": 0.26,
+    "gateFrom": -0.02,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3600,
+    "v": 0.17600000000000002,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.12
+   }
+  },
+  {
+   "word": "BEAT",
+   "strength": 0.74,
+   "layers": [
+    {
+     "fn": "impact",
+     "args": {
+      "v": 1.0,
+      "f0": 66,
+      "f1": 41,
+      "d": 0.9,
+      "c": 0.19
+     },
+     "pan": 0,
+     "near": 0,
+     "far": 0,
+     "group": "words",
+     "tonal": true,
+     "name": "BEAT"
+    },
+    {
+     "fn": "contact",
+     "args": {
+      "v": 0.55,
+      "hard": 0.95,
+      "d": 0.06
+     },
+     "pan": 0.2,
+     "near": 0.2,
+     "far": 0.06,
+     "group": "words",
+     "tonal": false
+    },
+    {
+     "fn": "knock",
+     "args": {
+      "v": 0.5,
+      "lo": 190,
+      "hi": 900,
+      "c": 0.02
+     },
+     "pan": 0.1,
+     "near": 0.22,
+     "far": 0.05,
+     "group": "words",
+     "tonal": false
+    }
+   ],
+   "air": {
+    "from": -0.02,
+    "to": 0.26,
+    "gateFrom": -0.02,
+    "gateTo": 0.24,
+    "lo": 700,
+    "hi": 3600,
+    "v": 0.198,
+    "bw": 0.5,
+    "power": 1.0,
+    "near": 0.05,
+    "far": 0.12
+   }
+  }
+ ],
+ "stop": {
+  "layers": [
+   {
+    "fn": "contact",
+    "args": {
+     "v": 0.24,
+     "hard": 1.25
+    },
+    "pan": 0.5,
+    "near": 0.18,
+    "far": 0.06,
+    "group": "words",
+    "tonal": false,
+    "name": "full stop"
+   },
+   {
+    "fn": "body",
+    "args": {
+     "v": 0.16,
+     "f": 150,
+     "c": 0.014
+    },
+    "pan": 0.3,
+    "near": 0.12,
+    "far": 0.04,
+    "group": "words",
+    "tonal": true
+   },
+   {
+    "fn": "glass",
+    "args": {
+     "v": 0.075,
+     "f": 1460,
+     "d": 0.5,
+     "partials": "PANE"
+    },
+    "pan": 0.5,
+    "near": 0.1,
+    "far": 0.4,
+    "group": "words",
+    "tonal": true
+   }
+  ]
+ },
+ "gather": {
+  "v": 0.075,
+  "spread": 0.25,
+  "rise": [
+   1.0,
+   0.0
+  ],
+  "hard": [
+   0.8,
+   1.3
+  ],
+  "d": 0.03,
+  "endBefore": 0.03,
+  "offset": -0.29,
+  "over": 0.22,
+  "near": 0.2,
+  "far": 0.04
+ },
+ "music": {
+  "note": "Only for music made for the film.",
+  "gain": [
+   {
+    "from": "first",
+    "t": -0.75,
+    "gain": 0.98
+   },
+   {
+    "from": "first",
+    "t": -0.3,
+    "gain": 0.5
+   },
+   {
+    "from": "first",
+    "t": -0.1,
+    "gain": 0.0
+   },
+   {
+    "from": "first",
+    "t": -0.015,
+    "gain": 0.0
+   },
+   {
+    "from": "first",
+    "t": -0.008,
+    "gain": 1.16
+   },
+   {
+    "from": "stop",
+    "t": -0.05,
+    "gain": 1.1
+   },
+   {
+    "from": "stop",
+    "t": 0.3,
+    "gain": 0.84
+   }
+  ],
+  "lowpass": [
+   {
+    "from": "first",
+    "t": -0.8,
+    "hz": 18000
+   },
+   {
+    "from": "first",
+    "t": -0.3,
+    "hz": 2500
+   },
+   {
+    "from": "first",
+    "t": -0.02,
+    "hz": 2500
+   },
+   {
+    "from": "first",
+    "t": 0.0,
+    "hz": 18000
+   }
+  ],
+  "alsoOnTheWord": "the score puts its own kick (.42) and a short chord (.30, .22, .27) on the three words; pads and tape noise are at zero from 0.14 s before the first word"
+ },
+ "groupGainDb": {},
+ "master": {
+  "fxGain": 0.8,
+  "ceilingDb": -1.4,
+  "targetLufs": -13.2,
+  "duckMusicAtMostDb": 3.0
+ }
+}

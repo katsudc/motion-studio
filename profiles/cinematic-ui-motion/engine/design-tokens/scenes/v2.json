@@ -1,0 +1,3134 @@
+{
+ "film": "v2",
+ "composition": "FeelEveryBeatV2",
+ "fps": 60,
+ "seconds": 20,
+ "note": "Read from the running original code by design-tokens/tools/extract_scenes.mjs. World units: one unit is one pixel at camera distance 1600 on a 1920 frame. \"values\" holds up to 40 different sets of arguments for one place in the code, without the running time; \"distinct\" is how many there were.",
+ "cues": {
+  "fps": 60,
+  "bpm": 120,
+  "week": [0.36, 0.49, 0.61, 0.72, 0.82, 0.91, 0.99],
+  "hours": {
+   "start": 0.9,
+   "step": 0.029,
+   "count": 24
+  },
+  "push": [1.38, 2.06],
+  "fill": [1.84, 2.18, 2.5],
+  "collapse": [2.53, 2.7],
+  "pill": 2.7,
+  "count1": [2.74, 3.56],
+  "ring1": [2.8, 3.66],
+  "bud2": 3.76,
+  "metric2": 3.96,
+  "count2": [4, 4.7],
+  "ring2": [4.03, 4.84],
+  "bud3": 4.06,
+  "metric3": 4.23,
+  "count3": [4.26, 4.86],
+  "ring3": [4.28, 4.97],
+  "climb": [4.97, 5.62],
+  "made": 5.18,
+  "cover": 5.34,
+  "track": [5.8, 8],
+  "select": 8,
+  "player": 8.08,
+  "title": 8.3,
+  "controls": [8.47, 8.54, 8.6, 8.67, 8.75],
+  "zoom": [9.14, 9.84],
+  "arm": 9.84,
+  "press": 10,
+  "release": 10.07,
+  "emerge": 10.18,
+  "land": 11,
+  "wave": 11.75,
+  "dive": [11.6, 12.5],
+  "gather": [13.25, 13.97],
+  "words": [14, 14.375, 14.75],
+  "impact": 14,
+  "dot": 15,
+  "leave": 16.04,
+  "slogan": 16.42,
+  "text": 16.56,
+  "tap": 17.25,
+  "contract": [17.6, 17.96],
+  "logo": 18,
+  "word": 18.02,
+  "fade": [19.3, 19.95],
+  "passes": [6.823, 6.94, 7.058, 7.221, 7.558],
+  "trailPan": [
+   [10.18, 0],
+   [11, -0.5],
+   [14, 0]
+  ],
+  "wheels": [
+   [27, 14, 2],
+   [18, 3],
+   [22, 11, 5]
+  ]
+ },
+ "camera": {
+  "source": "src/feel-every-beat-v2/world.ts",
+  "start": {
+   "x": -150,
+   "y": 780,
+   "z": 0,
+   "dist": 860,
+   "pitch": 70,
+   "yaw": -19,
+   "roll": 0,
+   "fx": -240,
+   "fy": 740,
+   "fz": 0,
+   "lens": 34,
+   "edge": 3
+  },
+  "moves": [
+   {
+    "from": -0.1,
+    "to": 1.2,
+    "ease": "glide: cubic-bezier(0.3, 0.12, 0.2, 1)",
+    "shot": {
+     "x": 0,
+     "y": -40,
+     "dist": 1600,
+     "pitch": 61,
+     "yaw": 7,
+     "lens": 58
+    }
+   },
+   {
+    "from": 0.12,
+    "to": 0.95,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "fx": 90,
+     "fy": 200
+    }
+   },
+   {
+    "from": 0.8,
+    "to": 1.5,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "fx": 40,
+     "fy": -400,
+     "yaw": 12,
+     "dist": 1690
+    }
+   },
+   {
+    "from": 1.38,
+    "to": 2.06,
+    "ease": "whip: cubic-bezier(0.66, 0, 0.06, 1)",
+    "shot": {
+     "x": 208,
+     "y": 232,
+     "dist": 960,
+     "pitch": 13,
+     "yaw": -6,
+     "fx": 218,
+     "fy": 246,
+     "lens": 60,
+     "edge": 4
+    }
+   },
+   {
+    "from": 1.96,
+    "to": 2.62,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "x": 218,
+     "y": 246,
+     "dist": 860,
+     "pitch": 0,
+     "yaw": 0,
+     "lens": 40
+    }
+   },
+   {
+    "from": 2.54,
+    "to": 2.98,
+    "ease": "glide: cubic-bezier(0.3, 0.12, 0.2, 1)",
+    "shot": {
+     "y": 230,
+     "dist": 1230,
+     "lens": 30,
+     "fy": 250,
+     "edge": 0
+    }
+   },
+   {
+    "from": 2.86,
+    "to": 3.66,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "dist": 1040
+    }
+   },
+   {
+    "from": 3.44,
+    "to": 4.3,
+    "ease": "whip: cubic-bezier(0.66, 0, 0.06, 1)",
+    "shot": {
+     "x": 666,
+     "dist": 1510,
+     "fx": 700
+    }
+   },
+   {
+    "from": 4.05,
+    "to": 4.95,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "x": 734,
+     "dist": 1430
+    }
+   },
+   {
+    "from": 4.8,
+    "to": 5.56,
+    "ease": "heavy: cubic-bezier(0.5, 0, 0.1, 1)",
+    "shot": {
+     "x": 796,
+     "y": 850,
+     "dist": 1290,
+     "fx": 700,
+     "fy": 850,
+     "lens": 96
+    }
+   },
+   {
+    "from": 5.36,
+    "to": 6.2,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "yaw": -13,
+     "pitch": 2,
+     "x": 850,
+     "dist": 1230,
+     "lens": 60
+    }
+   },
+   {
+    "from": 5.9,
+    "to": 6.96,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "yaw": -50,
+     "pitch": 7,
+     "dist": 900,
+     "y": 800,
+     "lens": 56,
+     "edge": 3
+    }
+   },
+   {
+    "from": 7.36,
+    "to": 8.06,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "yaw": 0,
+     "pitch": 0,
+     "dist": 1150,
+     "y": 820,
+     "edge": 0
+    }
+   },
+   {
+    "from": 7.96,
+    "to": 8.66,
+    "ease": "whip: cubic-bezier(0.66, 0, 0.06, 1)",
+    "shot": {
+     "dist": 1480,
+     "lens": 30
+    }
+   },
+   {
+    "from": 8.5,
+    "to": 9.2,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "dist": 1440
+    }
+   },
+   {
+    "from": 9.14,
+    "to": 9.84,
+    "ease": "whip: cubic-bezier(0.66, 0, 0.06, 1)",
+    "shot": {
+     "x": 3436,
+     "y": 648,
+     "dist": 430,
+     "pitch": 10,
+     "yaw": -13,
+     "fx": 3436,
+     "fy": 648,
+     "lens": 24,
+     "edge": 3
+    }
+   },
+   {
+    "from": 9.82,
+    "to": 10,
+    "ease": "in: cubic-bezier(0.72, 0, 0.92, 0.36)",
+    "shot": {
+     "dist": 402
+    }
+   },
+   {
+    "from": 10,
+    "to": 10.22,
+    "ease": "out: cubic-bezier(0.12, 0.9, 0.18, 1)",
+    "shot": {
+     "dist": 446,
+     "pitch": 5,
+     "yaw": -7
+    }
+   },
+   {
+    "from": 10.1,
+    "to": 10.94,
+    "ease": "pull: cubic-bezier(0.42, 0, 0.12, 1)",
+    "shot": {
+     "x": 5010,
+     "y": 1006,
+     "dist": 1660,
+     "pitch": 0,
+     "yaw": 0,
+     "fx": 5120,
+     "fy": 1000,
+     "lens": 26,
+     "edge": 0
+    }
+   },
+   {
+    "from": 10.9,
+    "to": 11.7,
+    "ease": "out: cubic-bezier(0.12, 0.9, 0.18, 1)",
+    "shot": {
+     "x": 5060,
+     "dist": 1610
+    }
+   },
+   {
+    "from": 13.16,
+    "to": 13.95,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "x": 6190.916,
+     "y": 1000,
+     "dist": 1230,
+     "pitch": 0,
+     "yaw": 0,
+     "fx": 6645.588,
+     "fy": 1000,
+     "lens": 34,
+     "edge": 0
+    }
+   },
+   {
+    "from": 14.1,
+    "to": 15.12,
+    "ease": "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)",
+    "shot": {
+     "x": 6645.588,
+     "dist": 2140
+    }
+   },
+   {
+    "from": 16.02,
+    "to": 16.66,
+    "ease": "whip: cubic-bezier(0.66, 0, 0.06, 1)",
+    "shot": {
+     "dist": 1200,
+     "lens": 70
+    }
+   },
+   {
+    "from": 16.5,
+    "to": 17.5,
+    "ease": "inOut: cubic-bezier(0.76, 0, 0.2, 1)",
+    "shot": {
+     "dist": 1160,
+     "lens": 26
+    }
+   },
+   {
+    "from": 17.6,
+    "to": 18.3,
+    "ease": "heavy: cubic-bezier(0.5, 0, 0.1, 1)",
+    "shot": {
+     "x": 6621.988,
+     "dist": 2060
+    }
+   }
+  ],
+  "nudges": [
+   {
+    "at": 8,
+    "size": 9
+   },
+   {
+    "at": 10,
+    "size": -7
+   },
+   {
+    "at": 14,
+    "size": 20
+   },
+   {
+    "at": 14.375,
+    "size": 12
+   },
+   {
+    "at": 14.75,
+    "size": 14
+   }
+  ]
+ },
+ "light": {
+  "key.radius": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:21",
+   "keys": [
+    [0, 560],
+    [1.4, 820],
+    [2.1, 640],
+    [5.4, 900],
+    [8, 820],
+    [9.9, 620]
+   ]
+  },
+  "key.gain": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:21",
+   "keys": [
+    [0, 0.5],
+    [0.5, 1.12],
+    [1.8, 1.05],
+    [2.45, 0.7],
+    [5.4, 1],
+    [8.3, 1.15],
+    [9.9, 0.9]
+   ]
+  },
+  "lampB.gain": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:25",
+   "keys": [
+    [10.18, 1.2],
+    [10.48, 2.8, "linear"],
+    [11, 3],
+    [11.75, 1.4],
+    [15, 1.2],
+    [15.3, 0.3],
+    [16.42, 0.5],
+    [16.72, 0.06]
+   ]
+  },
+  "box.x": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:26",
+   "keys": [
+    [0, 0.1],
+    [1.4, 0.16],
+    [2.2, -0.1],
+    [6, 0.1],
+    [7, -0.62],
+    [8.2, 0.05],
+    [9.9, 0.2]
+   ]
+  },
+  "room.topA": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:40",
+   "keys": [
+    [0, 0],
+    [0.7, 0.1],
+    [1.6, 0.07],
+    [2.52, 0.05],
+    [2.9, 0.44, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.8, 0.36],
+    [4.9, 0.4],
+    [5.6, 0.2],
+    [6.4, 0.24],
+    [7, 0.07],
+    [8, 0.12],
+    [8.7, 0.34],
+    [9.2, 0.3],
+    [9.8, 0.04],
+    [10.4, 0.02],
+    [11.3, 0.13],
+    [12.1, 0.05],
+    [13.6, 0.02],
+    [13.98, 0],
+    [14.1, 0.1, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [15.05, 0.2],
+    [16, 0.17],
+    [16.6, 0.36],
+    [17.5, 0.3],
+    [18.1, 0.22],
+    [19, 0.17],
+    [20, 0.14]
+   ]
+  },
+  "room.topShape.x": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:46",
+   "keys": [
+    [0, 0.5],
+    [2.6, 0.3],
+    [2.9, -0.12],
+    [4.6, 0.34],
+    [5.8, -0.2],
+    [8.4, 0.22],
+    [11.2, -0.3],
+    [15, 0.16],
+    [16.6, -0.1],
+    [18.2, 0.06],
+    [20, 0]
+   ]
+  },
+  "room.topShape.y": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:47",
+   "keys": [
+    [0, 1.4],
+    [2.7, 1.32],
+    [5.4, 1.42],
+    [8.4, 1.36],
+    [14, 1.5],
+    [16.6, 1.3],
+    [18.2, 1.36],
+    [20, 1.42]
+   ]
+  },
+  "room.topShape.w": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:48",
+   "keys": [
+    [0, 0.9],
+    [2.9, 1],
+    [4.6, 1.25],
+    [5.8, 0.9],
+    [8.5, 1.2],
+    [14, 1.3],
+    [16.8, 0.95],
+    [18.4, 1],
+    [20, 1.05]
+   ]
+  },
+  "room.topShape.h": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:49",
+   "keys": [
+    [0, 0.6],
+    [2.9, 0.78],
+    [5.8, 0.62],
+    [8.5, 0.74],
+    [14, 0.6],
+    [16.8, 0.74],
+    [18.4, 0.7],
+    [20, 0.62]
+   ]
+  },
+  "room.envA": {
+   "clock": "seconds of this film",
+   "source": "src/feel-every-beat-v2/scenes/room.ts:52",
+   "keys": [
+    [0, 0],
+    [0.8, 0.02],
+    [2.5, 0.01],
+    [3, 0.013],
+    [5, 0.014],
+    [6.6, 0.016],
+    [8.4, 0.016],
+    [9.7, 0.008],
+    [11.2, 0.014],
+    [13.9, 0],
+    [15, 0.01],
+    [16.2, 0.01],
+    [16.8, 0.013],
+    [18.3, 0.006],
+    [20, 0]
+   ]
+  }
+ },
+ "layout": {
+  "BAR": {
+   "x": 218,
+   "base": 60,
+   "w": 64,
+   "h": 372,
+   "index": 5
+  },
+  "AVG": 0.68,
+  "PILL_Y": 250,
+  "PILLS": [
+   {
+    "x": 218,
+    "w": 384
+   },
+   {
+    "x": 700,
+    "w": 316
+   },
+   {
+    "x": 1158,
+    "w": 340
+   }
+  ],
+  "PILL_H": 150,
+  "SHELF": {
+   "x": 700,
+   "y": 820,
+   "size": 440,
+   "pitch": 500,
+   "header": 1112
+  },
+  "PICK": 5,
+  "PLAYER": {
+   "x": 3200,
+   "y": 820,
+   "w": 1240,
+   "h": 520
+  },
+  "COL": {
+   "x": 3108,
+   "w": 656
+  },
+  "PLAY": {
+   "x": 3436,
+   "y": 648,
+   "r": 58
+  },
+  "RUN": {
+   "x": 4500,
+   "y": 1000,
+   "w": 1240,
+   "step": 26
+  },
+  "SPEED": 416,
+  "COAST": {
+   "v": 2350,
+   "tau": 0.15,
+   "creep": 46
+  },
+  "WAKE": {
+   "a": 11.71,
+   "d": 0.34
+  },
+  "HEAD": {
+   "size": 176,
+   "left": 5840.916,
+   "right": 7450.26,
+   "x": 6645.588,
+   "y": 1000,
+   "base": 935.848,
+   "cap": 128.304
+  },
+  "STOP": {
+   "x": 7437.412,
+   "y": 947.816,
+   "r": 12.32
+  },
+  "PILL": {
+   "w": 860,
+   "h": 146,
+   "x": 6645.588,
+   "y": 1000
+  },
+  "KNOB": {
+   "x": 6288.588,
+   "y": 1000,
+   "r": 47
+  },
+  "PATH": [
+   [960, 540],
+   [1004, 440],
+   [1082, 318],
+   [1190, 218],
+   [1310, 190],
+   [1372, 272],
+   [1322, 424],
+   [1136, 604],
+   [862, 738],
+   [588, 792],
+   [384, 756],
+   [286, 664],
+   [312, 572],
+   [0, 0]
+  ],
+  "ADV": {
+   "F": 0.64,
+   "E": 0.659,
+   "L": 0.581,
+   "V": 0.795,
+   "R": 0.747,
+   "Y": 0.738,
+   "B": 0.726,
+   "A": 0.784,
+   "T": 0.648,
+   ".": 0.207,
+   " ": 0.262
+  },
+  "PAIR": {
+   "FE": -0.004,
+   "EV": -0.012,
+   "VE": -0.016,
+   "RY": -0.036,
+   "Y ": -0.03,
+   "EA": 0.006,
+   "AT": -0.088,
+   "T.": -0.06,
+   "BE": 0.006
+  },
+  "TRACK": -0.014,
+  "ROOT": 0.4,
+  "RATE": 480
+ },
+ "type": [
+  {
+   "text": "Saturday, 19 December",
+   "size": 40,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "4h 07m",
+   "size": 116,
+   "weight": 600,
+   "tracking": -0.022,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "M",
+   "size": 34,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "T",
+   "size": 34,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "W",
+   "size": 34,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "F",
+   "size": 34,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "S",
+   "size": 34,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "avg",
+   "size": 32,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "6h",
+   "size": 32,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "0",
+   "size": 32,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "60m",
+   "size": 32,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "00",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "48m",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "right",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "0",
+   "size": 76,
+   "weight": 600,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "min",
+   "size": 34,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Listening time",
+   "size": 40,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#D5D8D8"
+  },
+  {
+   "text": "Artists",
+   "size": 40,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#D5D8D8"
+  },
+  {
+   "text": "Tracks",
+   "size": 40,
+   "weight": 500,
+   "tracking": 0,
+   "align": "center",
+   "firstColor": "#D5D8D8"
+  },
+  {
+   "text": "Made for you.",
+   "size": 104,
+   "weight": 700,
+   "tracking": -0.028,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Soft Static",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Mira Vale",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Blue Hour",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Elin Sund",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Glass Garden",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Petal Club",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Arcade",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Casa Norte",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Paper Moon",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Oka and Lund",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Heat Index",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Sol Parade",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Night Signal",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Nova Arden",
+   "size": [30, 38],
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Low Orbit",
+   "size": 36,
+   "weight": 600,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Kite Theory",
+   "size": 30,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Made for you",
+   "size": 28,
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#A0A3A6"
+  },
+  {
+   "text": "Night Signal",
+   "size": 84,
+   "weight": 700,
+   "tracking": -0.028,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "0:00",
+   "size": [26, 32],
+   "weight": 500,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "3:42",
+   "size": [26, 32],
+   "weight": 500,
+   "tracking": 0,
+   "align": "right",
+   "firstColor": "#66696C"
+  },
+  {
+   "text": "F",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "E",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "L",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "V",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "R",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "Y",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "B",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "A",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "T",
+   "size": 176,
+   "weight": 590,
+   "tracking": 0,
+   "align": "left",
+   "firstColor": "#E4FFEE"
+  },
+  {
+   "text": "Your sound. Your world.",
+   "size": 57,
+   "weight": 600,
+   "tracking": -0.014,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  },
+  {
+   "text": "Spotify",
+   "size": 192,
+   "weight": 750,
+   "tracking": -0.035,
+   "align": "left",
+   "firstColor": "#F5F5F7"
+  }
+ ],
+ "most": {
+  "shapes": 284,
+  "linePoints": 952
+ },
+ "timings": [
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:29",
+   "col": 18,
+   "kind": "ease",
+   "code": "const waking = ease(t, Q.wave, Q.wave + 0.42, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [11.75, 12.17, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:31",
+   "col": 16,
+   "kind": "ease",
+   "code": "const rail = ease(t, Q.land - 0.17, Q.land + 0.34, E.out);",
+   "distinct": 1,
+   "values": [
+    [10.83, 11.34, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:45",
+   "col": 31,
+   "kind": "smooth",
+   "code": "const on = (1 - waking) * smooth(Q.land - 0.05, Q.land + 0.14, t);",
+   "distinct": 1,
+   "values": [
+    [10.95, 11.14]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:47",
+   "col": 109,
+   "kind": "smooth",
+   "code": "d.text(\"3:42\", RUN.x + RUN.w, RUN.y - 74, { ...lab, color: C.dim, align: \"right\", alpha: (1 - waking) * smooth(Q.land + 0.1, Q.land + 0.3, t) });",
+   "distinct": 1,
+   "values": [
+    [11.1, 11.3]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:53",
+   "col": 21,
+   "kind": "ease",
+   "code": "const quiet = 1 - ease(t, Q.gather[0] - 0.1, Q.gather[0] + 0.4, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [13.15, 13.65, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:58",
+   "col": 18,
+   "kind": "smooth",
+   "code": "const up = smooth(0, 1, spring(t, Q.wave + 0.12 + Math.abs(b.x - x0) / 4200, 2.6, 0.9));",
+   "distinct": 1,
+   "values": [
+    [0, 1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:58",
+   "col": 31,
+   "kind": "spring",
+   "code": "const up = smooth(0, 1, spring(t, Q.wave + 0.12 + Math.abs(b.x - x0) / 4200, 2.6, 0.9));",
+   "distinct": 94,
+   "values": [
+    [12.04829, 2.6, 0.9],
+    [12.03591, 2.6, 0.9],
+    [12.02353, 2.6, 0.9],
+    [12.01115, 2.6, 0.9],
+    [11.99877, 2.6, 0.9],
+    [11.98639, 2.6, 0.9],
+    [11.974, 2.6, 0.9],
+    [11.96162, 2.6, 0.9],
+    [11.94924, 2.6, 0.9],
+    [11.93686, 2.6, 0.9],
+    [11.92448, 2.6, 0.9],
+    [11.9121, 2.6, 0.9],
+    [11.89972, 2.6, 0.9],
+    [11.88734, 2.6, 0.9],
+    [11.87496, 2.6, 0.9],
+    [11.87742, 2.6, 0.9],
+    [11.88981, 2.6, 0.9],
+    [11.90219, 2.6, 0.9],
+    [11.91457, 2.6, 0.9],
+    [11.92695, 2.6, 0.9],
+    [11.93933, 2.6, 0.9],
+    [11.95171, 2.6, 0.9],
+    [11.96409, 2.6, 0.9],
+    [11.97647, 2.6, 0.9],
+    [11.98885, 2.6, 0.9],
+    [12.00123, 2.6, 0.9],
+    [12.01361, 2.6, 0.9],
+    [12.026, 2.6, 0.9],
+    [12.03838, 2.6, 0.9],
+    [12.05076, 2.6, 0.9],
+    [12.06314, 2.6, 0.9],
+    [12.07552, 2.6, 0.9],
+    [12.0879, 2.6, 0.9],
+    [12.10028, 2.6, 0.9],
+    [12.11266, 2.6, 0.9],
+    [12.12504, 2.6, 0.9],
+    [12.13742, 2.6, 0.9],
+    [12.14981, 2.6, 0.9],
+    [12.16219, 2.6, 0.9],
+    [12.17457, 2.6, 0.9]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:63",
+   "col": 16,
+   "kind": "spring",
+   "code": "const up = spring(t, Q.wave + Math.abs(b.x - x0) / 5600, 4.6, 0.78);",
+   "distinct": 187,
+   "values": [
+    [11.88372, 4.6, 0.78],
+    [11.87907, 4.6, 0.78],
+    [11.87443, 4.6, 0.78],
+    [11.86979, 4.6, 0.78],
+    [11.86515, 4.6, 0.78],
+    [11.8605, 4.6, 0.78],
+    [11.85586, 4.6, 0.78],
+    [11.85122, 4.6, 0.78],
+    [11.84657, 4.6, 0.78],
+    [11.84193, 4.6, 0.78],
+    [11.83729, 4.6, 0.78],
+    [11.83265, 4.6, 0.78],
+    [11.828, 4.6, 0.78],
+    [11.82336, 4.6, 0.78],
+    [11.81872, 4.6, 0.78],
+    [11.81407, 4.6, 0.78],
+    [11.80943, 4.6, 0.78],
+    [11.80479, 4.6, 0.78],
+    [11.80015, 4.6, 0.78],
+    [11.7955, 4.6, 0.78],
+    [11.79086, 4.6, 0.78],
+    [11.78622, 4.6, 0.78],
+    [11.78157, 4.6, 0.78],
+    [11.77693, 4.6, 0.78],
+    [11.77229, 4.6, 0.78],
+    [11.76765, 4.6, 0.78],
+    [11.763, 4.6, 0.78],
+    [11.75836, 4.6, 0.78],
+    [11.75372, 4.6, 0.78],
+    [11.75093, 4.6, 0.78],
+    [11.75557, 4.6, 0.78],
+    [11.76021, 4.6, 0.78],
+    [11.76485, 4.6, 0.78],
+    [11.7695, 4.6, 0.78],
+    [11.77414, 4.6, 0.78],
+    [11.77878, 4.6, 0.78],
+    [11.78343, 4.6, 0.78],
+    [11.78807, 4.6, 0.78],
+    [11.79271, 4.6, 0.78],
+    [11.79735, 4.6, 0.78]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:66",
+   "col": 18,
+   "kind": "smooth",
+   "code": "const past = smooth(-0.012, 0.012, since);",
+   "distinct": 1,
+   "values": [
+    [-0.012, 0.012]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:78",
+   "col": 15,
+   "kind": "ease",
+   "code": "const k = ease(t, Q.gather[0] + lag, Q.gather[1] - 0.24 + lag, E.inOut);",
+   "distinct": 18,
+   "values": [
+    [13.25, 13.73, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.2518, 13.7318, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.26812, 13.74812, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.28505, 13.76505, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.30198, 13.78198, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.32337, 13.80337, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.34247, 13.82247, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.35131, 13.83131, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.36007, 13.84007, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.37699, 13.85699, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.39749, 13.87749, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.40142, 13.88142, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.40542, 13.88542, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.42001, 13.90001, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.43886, 13.91886, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.4583, 13.9383, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.4671, 13.9471, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [13.47878, 13.95878, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:109",
+   "col": 65,
+   "kind": "smooth",
+   "code": "const span = lerp(0.2, 0.33, clamp(now / 5200)) * (1 - 0.55 * smooth(Q.land, Q.land + 0.34, t));",
+   "distinct": 1,
+   "values": [
+    [11, 11.34]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:111",
+   "col": 16,
+   "kind": "smooth",
+   "code": "const born = smooth(Q.emerge, Q.emerge + 0.07, t);",
+   "distinct": 1,
+   "values": [
+    [10.18, 10.25]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:112",
+   "col": 20,
+   "kind": "ease",
+   "code": "const gone = 1 - ease(t, Q.land + 0.02, Q.land + 0.4, E.inOutSoft);",
+   "distinct": 1,
+   "values": [
+    [11.02, 11.4, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:118",
+   "col": 43,
+   "kind": "smooth",
+   "code": "const taper = u ** 1.55 * (1 - 0.45 * smooth(0.9, 1, u));",
+   "distinct": 1,
+   "values": [
+    [0.9, 1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:132",
+   "col": 16,
+   "kind": "hit",
+   "code": "const land = hit(t, Q.land, 0.1);",
+   "distinct": 1,
+   "values": [
+    [11, 0.1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:133",
+   "col": 15,
+   "kind": "hit",
+   "code": "const dot = hit(t, Q.dot, 0.13);",
+   "distinct": 1,
+   "values": [
+    [15, 0.13]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:135",
+   "col": 37,
+   "kind": "smooth",
+   "code": "const bead = flying ? 8.2 * one * smooth(Q.emerge - 0.02, Q.emerge + 0.05, t) : lerp(8.2 * px(Q.land), 11, smooth(Q.land, Q.land + 0.12, t)) * (1 + 0.16 * land);",
+   "distinct": 1,
+   "values": [
+    [10.16, 10.23]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:135",
+   "col": 110,
+   "kind": "smooth",
+   "code": "const bead = flying ? 8.2 * one * smooth(Q.emerge - 0.02, Q.emerge + 0.05, t) : lerp(8.2 * px(Q.land), 11, smooth(Q.land, Q.land + 0.12, t)) * (1 + 0.16 * land);",
+   "distinct": 1,
+   "values": [
+    [11, 11.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:137",
+   "col": 14,
+   "kind": "ease",
+   "code": "const up = ease(t, Q.wave - 0.03, Q.wave + 0.34, E.inOut) * (1 - ease(t, Q.dot - 0.13, Q.dot, E.inOut));",
+   "distinct": 1,
+   "values": [
+    [11.72, 12.09, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:137",
+   "col": 68,
+   "kind": "ease",
+   "code": "const up = ease(t, Q.wave - 0.03, Q.wave + 0.34, E.inOut) * (1 - ease(t, Q.dot - 0.13, Q.dot, E.inOut));",
+   "distinct": 1,
+   "values": [
+    [14.87, 15, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:138",
+   "col": 16,
+   "kind": "track",
+   "code": "const tall = track(t, [[Q.wave + 0.4, 430], [Q.gather[0], 430, E.linear], [Q.gather[1], HEAD.cap + 54, E.inOut]]);",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [12.15, 430],
+      [13.25, 430, "linear"],
+      [13.97, 182.304, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+     ]
+    ]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:139",
+   "col": 18,
+   "kind": "smooth",
+   "code": "const settle = smooth(Q.dot - 0.13, Q.dot, t);",
+   "distinct": 1,
+   "values": [
+    [14.87, 15]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:143",
+   "col": 55,
+   "kind": "smooth",
+   "code": "const y = lerp(p[1], HEAD.base + HEAD.cap / 2, up * smooth(Q.gather[0], Q.gather[1], t));",
+   "distinct": 1,
+   "values": [
+    [13.25, 13.97]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:145",
+   "col": 16,
+   "kind": "smooth",
+   "code": "const rest = smooth(Q.dot - 0.02, Q.dot + 0.3, t);",
+   "distinct": 1,
+   "values": [
+    [14.98, 15.3]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:146",
+   "col": 16,
+   "kind": "ease",
+   "code": "const move = ease(t, Q.leave - 0.02, Q.leave + 0.12, E.inOut) * (1 - smooth(Q.slogan - 0.14, Q.slogan, t));",
+   "distinct": 1,
+   "values": [
+    [16.02, 16.16, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:146",
+   "col": 72,
+   "kind": "smooth",
+   "code": "const move = ease(t, Q.leave - 0.02, Q.leave + 0.12, E.inOut) * (1 - smooth(Q.slogan - 0.14, Q.slogan, t));",
+   "distinct": 1,
+   "values": [
+    [16.28, 16.42]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/light.ts:151",
+   "col": 111,
+   "kind": "smooth",
+   "code": "if (up > 0.02 && t < Q.gather[1]) d.rect(p[0], RUN.y, 17, 17, { r: 8.5, fill: C.hot, z: 3, alpha: up * (1 - smooth(Q.gather[0] + 0.2, Q.gather[1] - 0.1, t)), glow: glow(0.5) });",
+   "distinct": 1,
+   "values": [
+    [13.45, 13.87]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/parts.ts:10",
+   "col": 15,
+   "kind": "ease",
+   "code": "const k = ease(t, at + i * step, at + i * step + dur, E.out);",
+   "distinct": 37,
+   "values": [
+    [2.92, 3.24, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [2.938, 3.258, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [2.956, 3.276, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [2.974, 3.294, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [2.992, 3.312, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.01, 3.33, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.028, 3.348, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.046, 3.366, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.064, 3.384, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.1, 3.42, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.118, 3.438, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.136, 3.456, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [3.154, 3.474, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.09, 4.41, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.112, 4.432, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.134, 4.454, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.156, 4.476, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.178, 4.498, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.2, 4.52, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.222, 4.542, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.42, 4.74, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.442, 4.762, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.464, 4.784, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.486, 4.806, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.508, 4.828, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.53, 4.85, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.18, 5.64, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.212, 5.672, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.244, 5.704, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.276, 5.736, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.34, 5.8, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.372, 5.832, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.404, 5.864, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.468, 5.928, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.5, 5.96, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.532, 5.992, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [5.564, 6.024, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/parts.ts:20",
+   "col": 25,
+   "kind": "ease",
+   "code": "return (AVG - 0.05) * ease(t, a, b + 0.02, RISE) + 0.05 * prog(t, b - 0.08, b + 0.1) + (1 - AVG) * ease(t, b + 0.06, c, SURGE);",
+   "distinct": 1,
+   "values": [
+    [1.84, 2.2, "cubic-bezier(0.42, 0, 0.3, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/parts.ts:20",
+   "col": 102,
+   "kind": "ease",
+   "code": "return (AVG - 0.05) * ease(t, a, b + 0.02, RISE) + 0.05 * prog(t, b - 0.08, b + 0.1) + (1 - AVG) * ease(t, b + 0.06, c, SURGE);",
+   "distinct": 1,
+   "values": [
+    [2.24, 2.5, "cubic-bezier(0.55, 0, 0.24, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/parts.ts:47",
+   "col": 15,
+   "kind": "smooth",
+   "code": "const f = smooth(1 - flip, 1, pos - base);",
+   "distinct": 66,
+   "values": [
+    [0.17073, 1],
+    [0, 1],
+    [0.17578, 1],
+    [0.22512, 1],
+    [0.27245, 1],
+    [0.31781, 1],
+    [0.36125, 1],
+    [0.40281, 1],
+    [0.44252, 1],
+    [0.48043, 1],
+    [0.51658, 1],
+    [0.55101, 1],
+    [0.58377, 1],
+    [0.6149, 1],
+    [0.64443, 1],
+    [0.67242, 1],
+    [0.69889, 1],
+    [0.7239, 1],
+    [0.74749, 1],
+    [0.76969, 1],
+    [0.79055, 1],
+    [0.81011, 1],
+    [0.82842, 1],
+    [0.8455, 1],
+    [0.9, 1],
+    [0.02992, 1],
+    [0.1334, 1],
+    [0.22924, 1],
+    [0.31774, 1],
+    [0.11696, 1],
+    [0.23665, 1],
+    [0.34501, 1],
+    [0.4426, 1],
+    [0.04361, 1],
+    [0.12009, 1],
+    [0.19237, 1],
+    [0.26058, 1],
+    [0.32484, 1],
+    [0.38527, 1],
+    [0.44197, 1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/parts.ts:55",
+   "col": 38,
+   "kind": "smooth",
+   "code": "alpha: (o.alpha ?? 1) * (1 - smooth(0.25, 0.95, Math.abs(off))) * lerp(1, 0.6, clamp((rate * travel - 24) / 60)), window: [y - size * 0.2, y + size * 0.92, size * 0.3],",
+   "distinct": 1,
+   "values": [
+    [0.25, 0.95]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:15",
+   "col": 52,
+   "kind": "ease",
+   "code": "const bar = (f > 0 ? 0.25 + 0.75 * f : 0) * (1 - ease(t, 2.56, 2.8, E.out)) * (1 + 0.9 * hit(t, Q.fill[2], 0.14));",
+   "distinct": 1,
+   "values": [
+    [2.56, 2.8, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:15",
+   "col": 92,
+   "kind": "hit",
+   "code": "const bar = (f > 0 ? 0.25 + 0.75 * f : 0) * (1 - ease(t, 2.56, 2.8, E.out)) * (1 + 0.9 * hit(t, Q.fill[2], 0.14));",
+   "distinct": 1,
+   "values": [
+    [2.5, 0.14]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:18",
+   "col": 17,
+   "kind": "smooth",
+   "code": "const press = smooth(Q.press - 0.03, Q.press + 0.02, t) * (0.25 + 0.75 * hit(t, Q.press, 0.16));",
+   "distinct": 1,
+   "values": [
+    [9.97, 10.02]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:18",
+   "col": 76,
+   "kind": "hit",
+   "code": "const press = smooth(Q.press - 0.03, Q.press + 0.02, t) * (0.25 + 0.75 * hit(t, Q.press, 0.16));",
+   "distinct": 1,
+   "values": [
+    [10, 0.16]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:25",
+   "col": 207,
+   "kind": "hit",
+   "code": "bCol: mul(C.green, flying ? track(t, [[Q.emerge, 1.2], [Q.emerge + 0.3, 2.8, E.linear], [Q.land, 3.0], [Q.wave, 1.4], [Q.dot, 1.2], [Q.dot + 0.3, 0.3], [Q.slogan, 0.5], [Q.slogan + 0.3, 0.06]]) + 0.5 * hit(t, Q.tap, 0.14) * (t < Q.logo ? 1 ",
+   "distinct": 1,
+   "values": [
+    [17.25, 0.14]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:36",
+   "col": 25,
+   "kind": "smooth",
+   "code": "const away = flying ? smooth(Q.emerge, Q.emerge + 0.1, t) * (1 - smooth(Q.land + 0.1, Q.wave, t)) : 0;",
+   "distinct": 1,
+   "values": [
+    [10.18, 10.28]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:36",
+   "col": 68,
+   "kind": "smooth",
+   "code": "const away = flying ? smooth(Q.emerge, Q.emerge + 0.1, t) * (1 - smooth(Q.land + 0.1, Q.wave, t)) : 0;",
+   "distinct": 1,
+   "values": [
+    [11.1, 11.75]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/room.ts:59",
+   "col": 15,
+   "kind": "ease",
+   "code": "fade: 1 - ease(t, Q.fade[0], Q.fade[1], E.inOut),",
+   "distinct": 1,
+   "values": [
+    [19.3, 19.95, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:22",
+   "col": 13,
+   "kind": "flowing",
+   "code": "const p = flowing([start, [1058, 334], [962, 410], [925, 520], [RIGHT, 640], [RIGHT, 760], [RIGHT, TOP - R]], [start[0] + 100, start[1]], [RIGHT, TOP + 90], 400, 14, 3);",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [1158, 323],
+      [1058, 334],
+      [962, 410],
+      [925, 520],
+      [920, 640],
+      [920, 760],
+      [920, 1018]
+     ],
+     [1258, 323],
+     [920, 1130],
+     400,
+     14,
+     3
+    ]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:50",
+   "col": 43,
+   "kind": "ease",
+   "code": "const swing = (t: number) => START * (1 - ease(t, BEGIN, BEGIN + OPEN, E.door));",
+   "distinct": 1,
+   "values": [
+    [5.20021, 5.92021, "door: cubic-bezier(0.22, 0.3, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:60",
+   "col": 16,
+   "kind": "ease",
+   "code": "const over = ease(t, TOPPED, TOPPED + 0.34, E.inOutSoft);",
+   "distinct": 1,
+   "values": [
+    [5.40021, 5.74021, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:61",
+   "col": 22,
+   "kind": "ease",
+   "code": "const down = 300 * ease(t, TOPPED + 0.22, TOPPED + 0.62, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [5.62021, 6.02021, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:68",
+   "col": 19,
+   "kind": "ease",
+   "code": "const out = 1 - ease(t, TOPPED + 0.16, TOPPED + 0.56, E.inOutSoft);",
+   "distinct": 1,
+   "values": [
+    [5.56021, 5.96021, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:69",
+   "col": 32,
+   "kind": "smooth",
+   "code": "const span = lerp(0.2, 0.13, smooth(TOPPED, TOPPED + 0.2, t));",
+   "distinct": 1,
+   "values": [
+    [5.40021, 5.60021]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:84",
+   "col": 20,
+   "kind": "ease",
+   "code": "const head = 1 - ease(t, 6.4, 6.8, E.linear);",
+   "distinct": 1,
+   "values": [
+    [6.4, 6.8, "linear"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:88",
+   "col": 16,
+   "kind": "ease",
+   "code": "const back = ease(t, Q.select - 0.05, Q.select + 0.42, E.out);",
+   "distinct": 1,
+   "values": [
+    [7.95, 8.42, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:96",
+   "col": 45,
+   "kind": "smooth",
+   "code": "const sheen = [pass * 1.1 + 0.2, 0.02 * smooth(6.7, 7.0, t) * (i === PICK ? 1 - smooth(7.4, 7.85, t) : 1)] as const;",
+   "distinct": 1,
+   "values": [
+    [6.7, 7]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:96",
+   "col": 85,
+   "kind": "smooth",
+   "code": "const sheen = [pass * 1.1 + 0.2, 0.02 * smooth(6.7, 7.0, t) * (i === PICK ? 1 - smooth(7.4, 7.85, t) : 1)] as const;",
+   "distinct": 1,
+   "values": [
+    [7.4, 7.85]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:101",
+   "col": 23,
+   "kind": "ease",
+   "code": "const lit = 1 - ease(t, start, start + 0.6, E.out);",
+   "distinct": 1,
+   "values": [
+    [5.20021, 5.80021, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:103",
+   "col": 51,
+   "kind": "smooth",
+   "code": "turn: swing(t), z: -half * sn - 1, alpha: smooth(start, start + 0.05, t) * (1 - back), tint: lerp(0.35, 0.96, ease(t, start, start + 0.5, E.inOut)),",
+   "distinct": 1,
+   "values": [
+    [5.20021, 5.25021]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:103",
+   "col": 119,
+   "kind": "ease",
+   "code": "turn: swing(t), z: -half * sn - 1, alpha: smooth(start, start + 0.05, t) * (1 - back), tint: lerp(0.35, 0.96, ease(t, start, start + 0.5, E.inOut)),",
+   "distinct": 1,
+   "values": [
+    [5.20021, 5.70021, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:104",
+   "col": 57,
+   "kind": "ease",
+   "code": "edge: 0.22 + 0.5 * lit, sheen: [lerp(1.3, -1.5, ease(t, start + 0.05, start + 0.62, E.inOut)), 0.06 * Math.sin(Math.PI * prog(t, start, start + 0.62))], emit: 0.12 * lit,",
+   "distinct": 1,
+   "values": [
+    [5.25021, 5.82021, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:110",
+   "col": 17,
+   "kind": "ease",
+   "code": "const a = ease(t, at, at + 0.78, E.pull);",
+   "distinct": 11,
+   "values": [
+    [5.54021, 6.32021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.98021, 6.76021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.47021, 6.25021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.91021, 6.69021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.84021, 6.62021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.42021, 6.20021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.49021, 6.27021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.56021, 6.34021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.63021, 6.41021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.70021, 6.48021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [5.77021, 6.55021, "pull: cubic-bezier(0.42, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:114",
+   "col": 98,
+   "kind": "smooth",
+   "code": "turn: -Math.sign(i) * 52 * far, z: -620 * far - 260 * back, alpha: clamp(a * 2.6) * (1 - smooth(0.25, 0.95, back)), tint: lerp(0.3, 0.94, a) * (1 - 0.6 * back), edge: 0.2, sheen,",
+   "distinct": 1,
+   "values": [
+    [0.25, 0.95]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:117",
+   "col": 16,
+   "kind": "smooth",
+   "code": "const la = smooth(6.3, 6.7, t) * (1 - clamp(back * 1.6));",
+   "distinct": 1,
+   "values": [
+    [6.3, 6.7]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:130",
+   "col": 16,
+   "kind": "ease",
+   "code": "const away = ease(t, Q.emerge - 0.06, Q.emerge + 0.46, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [10.12, 10.64, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:136",
+   "col": 16,
+   "kind": "spring",
+   "code": "const lock = spring(t, Q.select - 0.05, 6.4, 0.7);",
+   "distinct": 1,
+   "values": [
+    [7.95, 6.4, 0.7]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:137",
+   "col": 17,
+   "kind": "spring",
+   "code": "const slide = spring(t, Q.player, 3.7, 0.86);",
+   "distinct": 1,
+   "values": [
+    [8.08, 3.7, 0.86]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:138",
+   "col": 16,
+   "kind": "spring",
+   "code": "const grow = spring(t, Q.player + 0.035, 3.3, 0.84);",
+   "distinct": 1,
+   "values": [
+    [8.115, 3.3, 0.84]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:139",
+   "col": 16,
+   "kind": "spring",
+   "code": "const tall = spring(t, Q.player + 0.01, 4.2, 0.82);",
+   "distinct": 1,
+   "values": [
+    [8.09, 4.2, 0.82]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:153",
+   "col": 128,
+   "kind": "ease",
+   "code": "d.pool(mx, y, w, h, 44, artR - 20, y - 20, 250, 330, hex(\"#1B5A38\"), hex(\"#1B5A38\"), 0.05 * clamp(grow) * all * (1 - 0.8 * ease(t, Q.zoom[0], Q.zoom[1], E.linear)), zz);",
+   "distinct": 1,
+   "values": [
+    [9.14, 9.84, "linear"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:155",
+   "col": 52,
+   "kind": "ease",
+   "code": "d.pool(mx, y, w, h, 44, lerp(x + 100, x + 420, ease(t, 8.1, 9.8, E.inOutSoft)), y + h * 0.62, 460, 250, C.silver, C.silver, 0.035 * clamp(grow) * all, zz);",
+   "distinct": 1,
+   "values": [
+    [8.1, 9.8, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:157",
+   "col": 144,
+   "kind": "ease",
+   "code": "d.cover(0, cx, y, size, lerp(R, 26, clamp(slide)), { ...o, z: zz + 26 * lock * (1 - 0.7 * clamp(slide)), edge: 0.22, sheen: [lerp(-1.5, 1.8, ease(t, 7.98, 8.7, E.inOutSoft)), 0.05] });",
+   "distinct": 1,
+   "values": [
+    [7.98, 8.7, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:159",
+   "col": 35,
+   "kind": "ease",
+   "code": "const held = clamp(lock) * (1 - ease(t, Q.select + 0.05, Q.player + 0.16, E.linear));",
+   "distinct": 1,
+   "values": [
+    [8.05, 8.24, "linear"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:164",
+   "col": 43,
+   "kind": "ease",
+   "code": "const in_ = (at: number, dur = 0.42) => ease(t, at, at + dur, E.out);",
+   "distinct": 4,
+   "values": [
+    [8.18, 8.42, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [8.14, 8.34, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [8.25, 8.49, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [8.42, 8.98, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:165",
+   "col": 29,
+   "kind": "ease",
+   "code": "const dimmed = 1 - 0.45 * ease(t, Q.zoom[0] + 0.1, Q.zoom[1], E.linear);",
+   "distinct": 1,
+   "values": [
+    [9.24, 9.84, "linear"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:169",
+   "col": 49,
+   "kind": "ease",
+   "code": "const from = (at: number, dur = 0.5) => -(1 - ease(t, at, at + dur, E.out)) * 230;",
+   "distinct": 3,
+   "values": [
+    [8.2, 8.7, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [8.16, 8.72, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [8.27, 8.77, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:177",
+   "col": 87,
+   "kind": "smooth",
+   "code": "d.text(\"0:00\", Lx, y - 86, { ...c, size: 26, w: 500, color: C.dim, alpha: c.alpha * smooth(8.56, 8.78, t) });",
+   "distinct": 1,
+   "values": [
+    [8.56, 8.78]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:178",
+   "col": 103,
+   "kind": "smooth",
+   "code": "d.text(\"3:42\", Rt, y - 86, { ...c, size: 26, w: 500, align: \"right\", color: C.dim, alpha: c.alpha * smooth(8.7, 8.92, t) });",
+   "distinct": 1,
+   "values": [
+    [8.7, 8.92]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:182",
+   "col": 15,
+   "kind": "spring",
+   "code": "const s = spring(t, at - 0.02, 5.8, 0.74);",
+   "distinct": 5,
+   "values": [
+    [8.45, 5.8, 0.74],
+    [8.52, 5.8, 0.74],
+    [8.58, 5.8, 0.74],
+    [8.65, 5.8, 0.74],
+    [8.73, 5.8, 0.74]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:191",
+   "col": 16,
+   "kind": "ease",
+   "code": "const down = ease(t, Q.arm + 0.09, Q.press, E.in) * (1 - spring(t, Q.release, 6.2, 0.62));",
+   "distinct": 1,
+   "values": [
+    [9.93, 10, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:191",
+   "col": 60,
+   "kind": "spring",
+   "code": "const down = ease(t, Q.arm + 0.09, Q.press, E.in) * (1 - spring(t, Q.release, 6.2, 0.62));",
+   "distinct": 1,
+   "values": [
+    [10.07, 6.2, 0.62]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:196",
+   "col": 13,
+   "kind": "spring",
+   "code": "const s = spring(t, Q.controls[2] - 0.02, 5.2, 0.72);",
+   "distinct": 1,
+   "values": [
+    [8.58, 5.2, 0.72]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:200",
+   "col": 15,
+   "kind": "smooth",
+   "code": "const lit = smooth(Q.press - 0.02, Q.press + 0.06, t);",
+   "distinct": 1,
+   "values": [
+    [9.98, 10.06]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:201",
+   "col": 17,
+   "kind": "hit",
+   "code": "const flash = hit(t, Q.press, 0.12);",
+   "distinct": 1,
+   "values": [
+    [10, 0.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:219",
+   "col": 16,
+   "kind": "ease",
+   "code": "const lean = ease(t, Q.release + 0.02, go + 0.02, E.in);",
+   "distinct": 1,
+   "values": [
+    [10.09, 10.155, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:221",
+   "col": 17,
+   "kind": "ease",
+   "code": "const drawn = ease(t, go, Q.emerge + 0.27, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [10.135, 10.45, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:244",
+   "col": 100,
+   "kind": "smooth",
+   "code": "const w = Math.max(0.985 * left * (1 - v) ** lerp(0.62, 1.7, clamp(drawn * 1.5)), 6.5 * px * smooth(0, 0.12, drawn));",
+   "distinct": 1,
+   "values": [
+    [0, 0.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:245",
+   "col": 110,
+   "kind": "smooth",
+   "code": "return { p: at(lerp(Q.emerge, now, v)), w, c: mixc(body, foot, 0.35), core: mixc(C.mint, C.hot, v), k: smooth(0.25, 0.75, drawn) * (0.35 + 0.6 * v), a: smooth(0.04, 0.3, drawn) * (1 - smooth(0.72, 1, drawn)), g: glow(0.16) };",
+   "distinct": 1,
+   "values": [
+    [0.25, 0.75]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:245",
+   "col": 159,
+   "kind": "smooth",
+   "code": "return { p: at(lerp(Q.emerge, now, v)), w, c: mixc(body, foot, 0.35), core: mixc(C.mint, C.hot, v), k: smooth(0.25, 0.75, drawn) * (0.35 + 0.6 * v), a: smooth(0.04, 0.3, drawn) * (1 - smooth(0.72, 1, drawn)), g: glow(0.16) };",
+   "distinct": 1,
+   "values": [
+    [0.04, 0.3]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:245",
+   "col": 191,
+   "kind": "smooth",
+   "code": "return { p: at(lerp(Q.emerge, now, v)), w, c: mixc(body, foot, 0.35), core: mixc(C.mint, C.hot, v), k: smooth(0.25, 0.75, drawn) * (0.35 + 0.6 * v), a: smooth(0.04, 0.3, drawn) * (1 - smooth(0.72, 1, drawn)), g: glow(0.16) };",
+   "distinct": 1,
+   "values": [
+    [0.72, 1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:248",
+   "col": 18,
+   "kind": "ease",
+   "code": "const change = ease(t, Q.press - 0.005, Q.press + 0.115, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [9.995, 10.115, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/shelf.ts:249",
+   "col": 141,
+   "kind": "smooth",
+   "code": "d.morph(4, x + lerp(3, 0, change), y, 50, change, C.black, { scale: (0.7 + 0.3 * s) * (1 - p) * (1 - 0.35 * lean), alpha: clamp(s) * (1 - smooth(0.35, 0.95, lean)), z: 0.5 });",
+   "distinct": 1,
+   "values": [
+    [0.35, 0.95]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:16",
+   "col": 16,
+   "kind": "ease",
+   "code": "const gone = ease(t, Q.collapse[0] - 0.04, Q.collapse[1] + 0.06, E.in);",
+   "distinct": 1,
+   "values": [
+    [2.49, 2.76, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:17",
+   "col": 14,
+   "kind": "smooth",
+   "code": "const on = smooth(-0.05, 0.34, t) * (1 - gone);",
+   "distinct": 1,
+   "values": [
+    [-0.05, 0.34]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:27",
+   "col": 19,
+   "kind": "ease",
+   "code": "const drawn = ease(t, 0.16, 0.85, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [0.16, 0.85, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:32",
+   "col": 21,
+   "kind": "hit",
+   "code": "const flash = hit(t, at + 0.03, 0.11);",
+   "distinct": 7,
+   "values": [
+    [0.39, 0.11],
+    [0.52, 0.11],
+    [0.64, 0.11],
+    [0.75, 0.11],
+    [0.85, 0.11],
+    [0.94, 0.11],
+    [1.02, 0.11]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:33",
+   "col": 18,
+   "kind": "spring",
+   "code": "const up = spring(t, at - 0.02, 5.4, 0.78);",
+   "distinct": 7,
+   "values": [
+    [0.34, 5.4, 0.78],
+    [0.47, 5.4, 0.78],
+    [0.59, 5.4, 0.78],
+    [0.7, 5.4, 0.78],
+    [0.8, 5.4, 0.78],
+    [0.89, 5.4, 0.78],
+    [0.97, 5.4, 0.78]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:36",
+   "col": 50,
+   "kind": "smooth",
+   "code": "const own = i === BAR.index ? 1 + 0.35 * smooth(1.7, 1.95, t) : 1;",
+   "distinct": 1,
+   "values": [
+    [1.7, 1.95]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:40",
+   "col": 40,
+   "kind": "ease",
+   "code": "const chosen = i === BAR.index ? ease(t, 1.72, 2.05, E.out) : 0;",
+   "distinct": 1,
+   "values": [
+    [1.72, 2.05, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:41",
+   "col": 139,
+   "kind": "smooth",
+   "code": "d.text(DAY[i], weekX(i), BAR.base - 62, { ...o, size: 34, w: 500, align: \"center\", color: mixc(C.dim, C.white, chosen), alpha: on * smooth(at - 0.1, at + 0.12, t) });",
+   "distinct": 7,
+   "values": [
+    [0.26, 0.48],
+    [0.39, 0.61],
+    [0.51, 0.73],
+    [0.62, 0.84],
+    [0.72, 0.94],
+    [0.81, 1.03],
+    [0.89, 1.11]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:44",
+   "col": 18,
+   "kind": "ease",
+   "code": "const dash = ease(t, 0.5, 1.2, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [0.5, 1.2, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:46",
+   "col": 21,
+   "kind": "hit",
+   "code": "const crossed = hit(t, Q.fill[1] + 0.1, 0.18);",
+   "distinct": 1,
+   "values": [
+    [2.28, 0.18]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:60",
+   "col": 21,
+   "kind": "hit",
+   "code": "const flash = hit(t, at + 0.03, 0.1);",
+   "distinct": 24,
+   "values": [
+    [0.93, 0.1],
+    [0.959, 0.1],
+    [0.988, 0.1],
+    [1.017, 0.1],
+    [1.046, 0.1],
+    [1.075, 0.1],
+    [1.104, 0.1],
+    [1.133, 0.1],
+    [1.162, 0.1],
+    [1.191, 0.1],
+    [1.22, 0.1],
+    [1.249, 0.1],
+    [1.278, 0.1],
+    [1.307, 0.1],
+    [1.336, 0.1],
+    [1.365, 0.1],
+    [1.394, 0.1],
+    [1.423, 0.1],
+    [1.452, 0.1],
+    [1.481, 0.1],
+    [1.51, 0.1],
+    [1.539, 0.1],
+    [1.568, 0.1],
+    [1.597, 0.1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:61",
+   "col": 28,
+   "kind": "spring",
+   "code": "const v = HOURS[i] * spring(t, at - 0.02, 5, 0.72);",
+   "distinct": 24,
+   "values": [
+    [0.88, 5, 0.72],
+    [0.909, 5, 0.72],
+    [0.938, 5, 0.72],
+    [0.967, 5, 0.72],
+    [0.996, 5, 0.72],
+    [1.025, 5, 0.72],
+    [1.054, 5, 0.72],
+    [1.083, 5, 0.72],
+    [1.112, 5, 0.72],
+    [1.141, 5, 0.72],
+    [1.17, 5, 0.72],
+    [1.199, 5, 0.72],
+    [1.228, 5, 0.72],
+    [1.257, 5, 0.72],
+    [1.286, 5, 0.72],
+    [1.315, 5, 0.72],
+    [1.344, 5, 0.72],
+    [1.373, 5, 0.72],
+    [1.402, 5, 0.72],
+    [1.431, 5, 0.72],
+    [1.46, 5, 0.72],
+    [1.489, 5, 0.72],
+    [1.518, 5, 0.72],
+    [1.547, 5, 0.72]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:87",
+   "col": 18,
+   "kind": "smooth",
+   "code": "const over = smooth(AVG - 0.02, 1, f);",
+   "distinct": 1,
+   "values": [
+    [0.66, 1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:88",
+   "col": 18,
+   "kind": "hit",
+   "code": "const peak = hit(t, Q.fill[2] - 0.01, 0.1);",
+   "distinct": 1,
+   "values": [
+    [2.49, 0.1]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:90",
+   "col": 120,
+   "kind": "ease",
+   "code": "z: LIFT + 2, r: 8, full: BAR.h, edge: lerp(9, 34, over), heat: 0.55 + 0.45 * over, flow: BAR.h * lerp(-0.4, 1.4, ease(t, 1.96, 2.44, E.inOutSoft)),",
+   "distinct": 1,
+   "values": [
+    [1.96, 2.44, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:102",
+   "col": 17,
+   "kind": "ease",
+   "code": "const under = ease(t, 4.94, 5.7, E.inOut);",
+   "distinct": 1,
+   "values": [
+    [4.94, 5.7, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:104",
+   "col": 26,
+   "kind": "smooth",
+   "code": "const dim = 1 - 0.85 * smooth(5.05, 5.6, t);",
+   "distinct": 1,
+   "values": [
+    [5.05, 5.6]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:107",
+   "col": 16,
+   "kind": "ease",
+   "code": "const fold = ease(t, ca + 0.02, cb, FOLD);",
+   "distinct": 1,
+   "values": [
+    [2.55, 2.7, "cubic-bezier(0.7, 0, 0.3, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:108",
+   "col": 16,
+   "kind": "spring",
+   "code": "const open = spring(t, Q.pill - 0.01, 4.7, 0.8);",
+   "distinct": 1,
+   "values": [
+    [2.69, 4.7, 0.8]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:109",
+   "col": 17,
+   "kind": "spring",
+   "code": "const openH = spring(t, Q.pill - 0.01, 5.8, 0.74);",
+   "distinct": 1,
+   "values": [
+    [2.69, 5.8, 0.74]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:110",
+   "col": 27,
+   "kind": "hit",
+   "code": "const budded = 0.012 * (hit(t, Q.bud2, 0.12) + hit(t, Q.bud3, 0.12));",
+   "distinct": 1,
+   "values": [
+    [3.76, 0.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:110",
+   "col": 50,
+   "kind": "hit",
+   "code": "const budded = 0.012 * (hit(t, Q.bud2, 0.12) + hit(t, Q.bud3, 0.12));",
+   "distinct": 1,
+   "values": [
+    [4.06, 0.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:113",
+   "col": 48,
+   "kind": "ease",
+   "code": "const y = lerp(BAR.base + BAR.h / 2, PILL_Y, ease(t, ca, cb + 0.04, E.inOut));",
+   "distinct": 1,
+   "values": [
+    [2.53, 2.74, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:114",
+   "col": 20,
+   "kind": "ease",
+   "code": "const heat = 1 - ease(t, Q.pill - 0.01, Q.pill + 0.16, E.out);",
+   "distinct": 1,
+   "values": [
+    [2.69, 2.86, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:115",
+   "col": 102,
+   "kind": "ease",
+   "code": "const ring = (span: readonly [number, number] | readonly number[], to: number, e = E.inOutSoft) => ease(t, span[0], span[1], e) * to;",
+   "distinct": 2,
+   "values": [
+    [2.8, 3.66, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"],
+    [4.03, 4.84, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:116",
+   "col": 47,
+   "kind": "smooth",
+   "code": "const liveIn = (span: readonly number[]) => smooth(span[0], span[0] + 0.1, t) * (1 - smooth(span[1] - 0.12, span[1] + 0.3, t));",
+   "distinct": 3,
+   "values": [
+    [2.8, 2.9],
+    [4.03, 4.13],
+    [4.28, 4.38]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:116",
+   "col": 88,
+   "kind": "smooth",
+   "code": "const liveIn = (span: readonly number[]) => smooth(span[0], span[0] + 0.1, t) * (1 - smooth(span[1] - 0.12, span[1] + 0.3, t));",
+   "distinct": 3,
+   "values": [
+    [3.54, 3.96],
+    [4.72, 5.14],
+    [4.85, 5.27]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:120",
+   "col": 116,
+   "kind": "hit",
+   "code": "capsule(d, BAR.x, y, w, h, { heat, z, alpha: dim, to: 0.01 + ring(Q.ring1, 0.71), live: liveIn(Q.ring1), done: hit(t, Q.ring1[1] - 0.05, 0.22) });",
+   "distinct": 1,
+   "values": [
+    [3.61, 0.22]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:122",
+   "col": 14,
+   "kind": "ease",
+   "code": "const ic = ease(t, Q.pill + 0.02, Q.pill + 0.24, E.out);",
+   "distinct": 1,
+   "values": [
+    [2.72, 2.94, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:125",
+   "col": 14,
+   "kind": "ease",
+   "code": "const n1 = ease(t, Q.pill + 0.15, Q.pill + 0.33, E.out);",
+   "distinct": 1,
+   "values": [
+    [2.85, 3.03, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:127",
+   "col": 100,
+   "kind": "smooth",
+   "code": "d.text(\"min\", BAR.x + 14 + nw / 2, y - 27, { ...o, size: 34, w: 600, color: C.grey, alpha: dim * smooth(2.98, 3.2, t) });",
+   "distinct": 1,
+   "values": [
+    [2.98, 3.2]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:138",
+   "col": 15,
+   "kind": "ease",
+   "code": "const g = ease(t, bud, at, E.inOut);",
+   "distinct": 2,
+   "values": [
+    [3.76, 3.96, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [4.06, 4.23, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:139",
+   "col": 15,
+   "kind": "spring",
+   "code": "const s = spring(t, at - 0.02, k === 1 ? 4.6 : 5.2, 0.8);",
+   "distinct": 2,
+   "values": [
+    [3.94, 4.6, 0.8],
+    [4.21, 5.2, 0.8]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:143",
+   "col": 54,
+   "kind": "smooth",
+   "code": "const near = Math.exp(-(head - x) / 34) * (1 - smooth(at, at + 0.2, t));",
+   "distinct": 2,
+   "values": [
+    [3.96, 4.16],
+    [4.23, 4.43]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:150",
+   "col": 20,
+   "kind": "ease",
+   "code": "const ht = 1 - ease(t, at, at + 0.14, E.out);",
+   "distinct": 2,
+   "values": [
+    [3.96, 4.1, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.23, 4.37, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:151",
+   "col": 18,
+   "kind": "hit",
+   "code": "const done = hit(t, rs[1] - 0.05, 0.2);",
+   "distinct": 2,
+   "values": [
+    [4.79, 0.2],
+    [4.92, 0.2]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:153",
+   "col": 40,
+   "kind": "ease",
+   "code": "const to = k === 2 ? 0.01 + 0.99 * ease(t, rs[0], rs[1], LAUNCH) : 0.01 + ring(rs, frac);",
+   "distinct": 1,
+   "values": [
+    [4.28, 4.97, "cubic-bezier(0.45, 0, 0.78, 0.62)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:154",
+   "col": 70,
+   "kind": "spring",
+   "code": "capsule(d, cx, PILL_Y, lerp(16, PILLS[k].w, s), lerp(16, PILL_H, spring(t, at - 0.02, k === 1 ? 5.8 : 6.4, 0.74)), { heat: ht, z, alpha: dim, to, live: liveIn(rs), done: k === 2 ? 0.7 * done : done, flip: k === 2 });",
+   "distinct": 2,
+   "values": [
+    [3.94, 5.8, 0.74],
+    [4.21, 6.4, 0.74]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/stats.ts:155",
+   "col": 15,
+   "kind": "ease",
+   "code": "const i = ease(t, at + 0.05, at + 0.26, E.out);",
+   "distinct": 2,
+   "values": [
+    [4.01, 4.22, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [4.28, 4.49, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:31",
+   "col": 20,
+   "kind": "smooth",
+   "code": "const calm = 1 - smooth(Q.dot - 0.05, Q.dot + 0.32, t);",
+   "distinct": 1,
+   "values": [
+    [14.95, 15.32]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:37",
+   "col": 15,
+   "kind": "ease",
+   "code": "const k = ease(t, at, at + 0.5, E.out);",
+   "distinct": 13,
+   "values": [
+    [14.01233, 14.51233, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.04058, 14.54058, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.06331, 14.56331, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.09731, 14.59731, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.38198, 14.88198, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.40768, 14.90768, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.42716, 14.92716, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.44543, 14.94543, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.47506, 14.97506, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.75424, 15.25424, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.78317, 15.28317, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.8024, 15.3024, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [14.83272, 15.33272, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:40",
+   "col": 18,
+   "kind": "ease",
+   "code": "const gone = ease(t, leftAt(l.x + l.w / 2), leftAt(l.x + l.w / 2) + 0.13, E.inOut);",
+   "distinct": 13,
+   "values": [
+    [16.34307, 16.47307, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.3257, 16.4557, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.30796, 16.43796, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.2913, 16.4213, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.26781, 16.39781, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.24, 16.37, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.215, 16.345, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.2025, 16.3325, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.19208, 16.32208, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.18167, 16.31167, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.17333, 16.30333, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.15667, 16.28667, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [16.1275, 16.2575, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:44",
+   "col": 61,
+   "kind": "smooth",
+   "code": "rim: { x, amount: writing ? 0.95 : 0.8 * calm + 0.9 * smooth(Q.leave, Q.leave + 0.1, t), color: mixc(C.mint, C.hot, 0.45) },",
+   "distinct": 1,
+   "values": [
+    [16.04, 16.14]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:67",
+   "col": 16,
+   "kind": "spring",
+   "code": "const open = spring(t, Q.slogan + 0.03, 3.5, 0.86);",
+   "distinct": 1,
+   "values": [
+    [16.45, 3.5, 0.86]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:68",
+   "col": 16,
+   "kind": "spring",
+   "code": "const tall = spring(t, Q.slogan, 4.6, 0.8);",
+   "distinct": 1,
+   "values": [
+    [16.42, 4.6, 0.8]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:69",
+   "col": 16,
+   "kind": "spring",
+   "code": "const knob = spring(t, Q.slogan - 0.05, 5.2, 0.78);",
+   "distinct": 1,
+   "values": [
+    [16.37, 5.2, 0.78]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:70",
+   "col": 17,
+   "kind": "ease",
+   "code": "const close = ease(t, Q.contract[0], Q.contract[1] - 0.02, E.whip);",
+   "distinct": 1,
+   "values": [
+    [17.6, 17.94, "whip: cubic-bezier(0.66, 0, 0.06, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:71",
+   "col": 16,
+   "kind": "ease",
+   "code": "const shut = ease(t, Q.contract[1] - 0.2, Q.contract[1], E.inOut);",
+   "distinct": 1,
+   "values": [
+    [17.76, 17.96, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:74",
+   "col": 30,
+   "kind": "ease",
+   "code": "const down = lift + 0.12 * ease(t, Q.tap - 0.07, Q.tap, E.in) * (1 - spring(t, Q.tap + 0.06, 6, 0.64));",
+   "distinct": 1,
+   "values": [
+    [17.18, 17.25, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:74",
+   "col": 72,
+   "kind": "spring",
+   "code": "const down = lift + 0.12 * ease(t, Q.tap - 0.07, Q.tap, E.in) * (1 - spring(t, Q.tap + 0.06, 6, 0.64));",
+   "distinct": 1,
+   "values": [
+    [17.31, 6, 0.64]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:85",
+   "col": 61,
+   "kind": "ease",
+   "code": "d.pool(mid, y, w, h, h / 2, lerp(L + 160, PILL.x + 210, ease(t, Q.slogan, Q.contract[0], E.inOutSoft)), y + h * 0.7, 330, h * 0.55, C.silver, C.silver, 0.07 * a);",
+   "distinct": 1,
+   "values": [
+    [16.42, 17.6, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:86",
+   "col": 85,
+   "kind": "hit",
+   "code": "d.pool(mid, y, w, h, h / 2, KNOB.x, y, 175, 110, C.green, C.green, a * (0.075 * hit(t, Q.tap, 0.18) + 0.01 * smooth(Q.tap, Q.tap + 0.1, t)));",
+   "distinct": 1,
+   "values": [
+    [17.25, 0.18]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:86",
+   "col": 114,
+   "kind": "smooth",
+   "code": "d.pool(mid, y, w, h, h / 2, KNOB.x, y, 175, 110, C.green, C.green, a * (0.075 * hit(t, Q.tap, 0.18) + 0.01 * smooth(Q.tap, Q.tap + 0.1, t)));",
+   "distinct": 1,
+   "values": [
+    [17.25, 17.35]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:88",
+   "col": 15,
+   "kind": "ease",
+   "code": "const lit = ease(t, Q.tap - 0.01, Q.tap + 0.09, E.out);",
+   "distinct": 1,
+   "values": [
+    [17.24, 17.34, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:89",
+   "col": 17,
+   "kind": "hit",
+   "code": "const flash = hit(t, Q.tap, 0.11);",
+   "distinct": 1,
+   "values": [
+    [17.25, 0.11]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:91",
+   "col": 21,
+   "kind": "smooth",
+   "code": "const birth = 1 - smooth(Q.slogan - 0.03, Q.slogan + 0.13, t);",
+   "distinct": 1,
+   "values": [
+    [16.39, 16.55]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:95",
+   "col": 22,
+   "kind": "spring",
+   "code": "const plus = clamp(spring(t, Q.slogan + 0.12, 5, 0.8));",
+   "distinct": 1,
+   "values": [
+    [16.54, 5, 0.8]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:96",
+   "col": 29,
+   "kind": "ease",
+   "code": "d.morph(5, KNOB.x, y, 50, ease(t, Q.tap + 0.005, Q.tap + 0.15, E.inOut), mixc(C.white, C.black, lit), { strokeW: 6, scale: (0.6 + 0.4 * plus) * (1 - down), alpha: plus * (1 - smooth(Q.contract[1] - 0.1, Q.contract[1], t)), z: 3 });",
+   "distinct": 1,
+   "values": [
+    [17.255, 17.4, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:96",
+   "col": 178,
+   "kind": "smooth",
+   "code": "d.morph(5, KNOB.x, y, 50, ease(t, Q.tap + 0.005, Q.tap + 0.15, E.inOut), mixc(C.white, C.black, lit), { strokeW: 6, scale: (0.6 + 0.4 * plus) * (1 - down), alpha: plus * (1 - smooth(Q.contract[1] - 0.1, Q.contract[1], t)), z: 3 });",
+   "distinct": 1,
+   "values": [
+    [17.86, 17.96]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:99",
+   "col": 20,
+   "kind": "ease",
+   "code": "const come = 1 - ease(t, Q.text - 0.1, Q.text + 0.46, E.out);",
+   "distinct": 1,
+   "values": [
+    [16.46, 17.02, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:100",
+   "col": 125,
+   "kind": "smooth",
+   "code": "d.text(\"Your sound. Your world.\", tx - 70 * come, y - 20, { size: 57, w: 600, track: -0.014, color: C.white, z: 1, alpha: smooth(Q.text - 0.04, Q.text + 0.12, t) * (1 - smooth(0.7, 0.98, close)), clipX: [KNOB.x + 60, R - 34, 24] });",
+   "distinct": 1,
+   "values": [
+    [16.52, 16.68]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:100",
+   "col": 172,
+   "kind": "smooth",
+   "code": "d.text(\"Your sound. Your world.\", tx - 70 * come, y - 20, { size: 57, w: 600, track: -0.014, color: C.white, z: 1, alpha: smooth(Q.text - 0.04, Q.text + 0.12, t) * (1 - smooth(0.7, 0.98, close)), clipX: [KNOB.x + 60, R - 34, 24] });",
+   "distinct": 1,
+   "values": [
+    [0.7, 0.98]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:109",
+   "col": 34,
+   "kind": "spring",
+   "code": "const s = LOGO * lerp(0.94, 1, spring(t, Q.logo - 0.02, 5, 0.9));",
+   "distinct": 1,
+   "values": [
+    [17.98, 5, 0.9]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:110",
+   "col": 16,
+   "kind": "hit",
+   "code": "const land = hit(t, Q.logo, 0.12);",
+   "distinct": 1,
+   "values": [
+    [18, 0.12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:111",
+   "col": 13,
+   "kind": "ease",
+   "code": "const k = ease(t, Q.word, Q.word + 0.56, E.out);",
+   "distinct": 1,
+   "values": [
+    [18.02, 18.58, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/scenes/title.ts:117",
+   "col": 15,
+   "kind": "ease",
+   "code": "const q = ease(t, a, a + 0.34, E.out);",
+   "distinct": 3,
+   "values": [
+    [18.02, 18.36, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [18.065, 18.405, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [18.11, 18.45, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:125",
+   "col": 13,
+   "kind": "track",
+   "code": "const x = track(t, [",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [13.9, 5733.3],
+      [13.98, 5806.916, "linear"],
+      [14.21, 6276.068, "hop: cubic-bezier(0.36, 0, 0.22, 1)"],
+      [14.355, 6290.068, "linear"],
+      [14.585, 6929.38, "hop: cubic-bezier(0.36, 0, 0.22, 1)"],
+      [14.73, 6943.38, "linear"],
+      [14.93, 7430.308, "hop: cubic-bezier(0.36, 0, 0.22, 1)"],
+      [15, 7437.412, "linear"],
+      [15.94, 7437.412, "linear"],
+      [16.04, 7452.412, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"],
+      [16.42, 6288.588, "whip: cubic-bezier(0.66, 0, 0.06, 1)"]
+     ]
+    ]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:129",
+   "col": 13,
+   "kind": "track",
+   "code": "const y = track(t, [[c + 0.1, RUN.y], [Q.dot, STOP.y, E.in], [Q.leave, STOP.y, E.linear], [Q.slogan, KNOB.y, E.inOut]]);",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [14.85, 1000],
+      [15, 947.816, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"],
+      [16.04, 947.816, "linear"],
+      [16.42, 1000, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+     ]
+    ]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:195",
+   "col": 15,
+   "kind": "ease",
+   "code": "const k = ease(t, a, b, e);",
+   "distinct": 25,
+   "values": [
+    [-0.1, 1.2, "glide: cubic-bezier(0.3, 0.12, 0.2, 1)"],
+    [0.12, 0.95, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [0.8, 1.5, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [1.38, 2.06, "whip: cubic-bezier(0.66, 0, 0.06, 1)"],
+    [1.96, 2.62, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [2.54, 2.98, "glide: cubic-bezier(0.3, 0.12, 0.2, 1)"],
+    [2.86, 3.66, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [3.44, 4.3, "whip: cubic-bezier(0.66, 0, 0.06, 1)"],
+    [4.05, 4.95, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [4.8, 5.56, "heavy: cubic-bezier(0.5, 0, 0.1, 1)"],
+    [5.36, 6.2, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [5.9, 6.96, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [7.36, 8.06, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [7.96, 8.66, "whip: cubic-bezier(0.66, 0, 0.06, 1)"],
+    [8.5, 9.2, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [9.14, 9.84, "whip: cubic-bezier(0.66, 0, 0.06, 1)"],
+    [9.82, 10, "in: cubic-bezier(0.72, 0, 0.92, 0.36)"],
+    [10, 10.22, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [10.1, 10.94, "pull: cubic-bezier(0.42, 0, 0.12, 1)"],
+    [10.9, 11.7, "out: cubic-bezier(0.12, 0.9, 0.18, 1)"],
+    [13.16, 13.95, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [14.1, 15.12, "inOutSoft: cubic-bezier(0.5, 0, 0.12, 1)"],
+    [16.02, 16.66, "whip: cubic-bezier(0.66, 0, 0.06, 1)"],
+    [16.5, 17.5, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"],
+    [17.6, 18.3, "heavy: cubic-bezier(0.5, 0, 0.1, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:204",
+   "col": 15,
+   "kind": "ease",
+   "code": "const z = ease(t, Q.zoom[0], Q.zoom[1], E.whip);",
+   "distinct": 1,
+   "values": [
+    [9.14, 9.84, "whip: cubic-bezier(0.66, 0, 0.06, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:213",
+   "col": 16,
+   "kind": "ease",
+   "code": "const ride = ease(t, Q.dive[0], Q.dive[1], E.inOut) * (1 - ease(t, 13.14, 13.92, E.inOut));",
+   "distinct": 1,
+   "values": [
+    [11.6, 12.5, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:213",
+   "col": 62,
+   "kind": "ease",
+   "code": "const ride = ease(t, Q.dive[0], Q.dive[1], E.inOut) * (1 - ease(t, 13.14, 13.92, E.inOut));",
+   "distinct": 1,
+   "values": [
+    [13.14, 13.92, "inOut: cubic-bezier(0.76, 0, 0.2, 1)"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:229",
+   "col": 42,
+   "kind": "ease",
+   "code": "export const shelfGlide = (t: number) => ease(t, Q.track[0], Q.track[1], GLIDE);",
+   "distinct": 1,
+   "values": [
+    [5.8, 8, "(x) => 1 - (1 - x ** 1.9) ** 2.6"]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:264",
+   "col": 13,
+   "kind": "nudge",
+   "code": "c.dist += nudge(t, Q.select, 9) + nudge(t, Q.press, -7) + nudge(t, Q.words[0], 20) + nudge(t, Q.words[1], 12) + nudge(t, Q.words[2], 14);",
+   "distinct": 1,
+   "values": [
+    [8, 9]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:264",
+   "col": 37,
+   "kind": "nudge",
+   "code": "c.dist += nudge(t, Q.select, 9) + nudge(t, Q.press, -7) + nudge(t, Q.words[0], 20) + nudge(t, Q.words[1], 12) + nudge(t, Q.words[2], 14);",
+   "distinct": 1,
+   "values": [
+    [10, -7]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:264",
+   "col": 61,
+   "kind": "nudge",
+   "code": "c.dist += nudge(t, Q.select, 9) + nudge(t, Q.press, -7) + nudge(t, Q.words[0], 20) + nudge(t, Q.words[1], 12) + nudge(t, Q.words[2], 14);",
+   "distinct": 1,
+   "values": [
+    [14, 20]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:264",
+   "col": 88,
+   "kind": "nudge",
+   "code": "c.dist += nudge(t, Q.select, 9) + nudge(t, Q.press, -7) + nudge(t, Q.words[0], 20) + nudge(t, Q.words[1], 12) + nudge(t, Q.words[2], 14);",
+   "distinct": 1,
+   "values": [
+    [14.375, 12]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:264",
+   "col": 115,
+   "kind": "nudge",
+   "code": "c.dist += nudge(t, Q.select, 9) + nudge(t, Q.press, -7) + nudge(t, Q.words[0], 20) + nudge(t, Q.words[1], 12) + nudge(t, Q.words[2], 14);",
+   "distinct": 1,
+   "values": [
+    [14.75, 14]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:324",
+   "col": 16,
+   "kind": "flowing",
+   "code": "const path = flowing(P, [start.x - 4, start.y + 120], [goal.x + 180, goal.y]);",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [826.53652, 569.09536],
+      [1004, 440],
+      [1082, 318],
+      [1190, 218],
+      [1310, 190],
+      [1372, 272],
+      [1322, 424],
+      [1136, 604],
+      [862, 738],
+      [588, 792],
+      [384, 756],
+      [286, 664],
+      [312, 572],
+      [427.82936, 545.8954]
+     ],
+     [822.53652, 689.09536],
+     [607.82936, 545.8954]
+    ]
+   ]
+  },
+  {
+   "at": "src/feel-every-beat-v2/world.ts:332",
+   "col": 31,
+   "kind": "track",
+   "code": "const body = (u: number) => track(u, [[0, 0.62], [0.16, 0.86, E.linear], [0.3, 0.64, E.linear], [0.56, 1.75, smoothE], [0.8, 0.95, smoothE], [1, 0, smoothE]]);",
+   "distinct": 1,
+   "values": [
+    [
+     [
+      [0, 0.62],
+      [0.16, 0.86, "linear"],
+      [0.3, 0.64, "linear"],
+      [0.56, 1.75, "function smoothE(x) { return x * x * (3 - 2 * x); }"],
+      [0.8, 0.95, "function smoothE(x) { return x * x * (3 - 2 * x); }"],
+      [1, 0, "function smoothE(x) { return x * x * (3 - 2 * x); }"]
+     ]
+    ]
+   ]
+  }
+ ]
+}

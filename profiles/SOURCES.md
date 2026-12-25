@@ -1,0 +1,11 @@
+Motion Studio 1.1 | Independent editorial adaptations. No skills or executables copied from these sources. Snapshot sources by decision:
+- Wait-state choice: https://raw.githubusercontent.com/flohoeller/affectui/d694347c069ecfa20e52105bb5a4a71d8ed1d2a6/skills/affectui/SKILL.md
+- Structural repair first: https://raw.githubusercontent.com/prathameshagrawal/design-anti-slop/5937afd3cd2fd271d0655bf166c1e115dc817f4c/skills/design-anti-slop/SKILL.md
+- Task-specific review: https://raw.githubusercontent.com/pbakaus/impeccable/baf94cc174f06237455ae511b7c0fff5ee38390f/.claude/skills/impeccable/SKILL.md
+- Prioritized checks: https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/320c80e692ff2a57f8a6ad53d3b300f57d0acc38/.claude/skills/ui-ux-pro-max/SKILL.md
+- Opening clarity: https://raw.githubusercontent.com/Leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md
+- Operational data: https://raw.githubusercontent.com/LeoStehlik/no-slop-ui/50a6a729f009597b3d1b992af475c455bec777ba/SKILL.md
+- Focal restraint: https://raw.githubusercontent.com/anthropics/skills/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md
+- Budgeted references: https://raw.githubusercontent.com/agshinrajabov/no-slop-design/ae2ecc20970ff982a7f2cc7b145d859e1df9ef21/SKILL.md
+- Shared tokens: https://raw.githubusercontent.com/Nutlope/hallmark/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/SKILL.md
+- Motion purpose: https://raw.githubusercontent.com/emilkowalski/skills/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/animate/SKILL.md
