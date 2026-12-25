@@ -9,33 +9,45 @@
 
 1. [Download the release ZIP](https://github.com/katsudc/motion-studio/releases/latest). Extract the inner `motion-studio` directory into your project's `.claude/skills/` folder. The entry point should be `.claude/skills/motion-studio/SKILL.md`.
 2. Open your Remotion project in Claude Code. Add your own footage, brand assets and authorized music to the project, outside the skill directory.
-3. Start with a short brief:
+3. Copy a prompt below into Claude Code and adapt it to your footage.
+
+## Prompts to try
+
+### App launch
 
 ```text
-/motion-studio Create a 20-second running shoe spot. Let a lane line
-become the headline. Show me a sound-on proof before the full render.
+Create a 15-second launch film for a shared notes app. Start with one blinking cursor. Turn it into a second writer's cursor and show two people finishing the same sentence. Keep the final sentence readable.
 ```
 
-Alternatively, from your project root:
+### Product commercial
 
-```sh
-git clone https://github.com/katsudc/motion-studio.git .claude/skills/motion-studio
+```text
+Make a 20-second running shoe ad using my product photos and track footage. Turn a lane line into the outline of the sole on the beat drop. Show me a short preview with sound before rendering the full film.
 ```
 
-Use a fresh destination. Keep your existing project and approved exports separate from the skill.
+### Concert edit
 
-## Pick the result, not the tool
+```text
+Cut my concert clips into a 15-second vertical edit. Start on a close-up, freeze the performer for one beat like a printed poster, then let the crowd burst through the poster as the music changes.
+```
 
-| Brief | Direction |
-| --- | --- |
-| Show a teammate accepting a live invitation | UI interaction and proof of the resulting state |
-| Cut concert footage into a vertical edit | Artist + social framing |
-| Introduce a running shoe | Sport + product continuity |
-| Build a title around a single phrase | Kinetic typography |
-| Lower the whooshes without changing picture | Sound only |
-| Review the pacing and explain the weakest cut | Critique only |
+### Kinetic typography
 
-Profiles can change between shots without changing the visual identity. Explicit instructions take priority over keyword hints. The agent does the creative work; this is not a standalone video generator.
+```text
+Animate the phrase “Make room for sound” in eight seconds. Start with the letters packed tightly together. Let the bass push them apart, then hold the full phrase in silence.
+```
+
+### Sound revision
+
+```text
+Keep every frame and the music unchanged. Remove the repeated whooshes, keep the final impact, and send me a short before-and-after comparison at matched volume.
+```
+
+### Edit review
+
+```text
+Watch my preview and identify the weakest transition. Give me the timestamp, explain where the eye loses focus, and suggest one fix. Don't change any files yet.
+```
 
 ## Inside
 
@@ -46,24 +58,12 @@ Profiles can change between shots without changing the visual identity. Explicit
 - [Tool guide](tools/USAGE.md): motion blur, directional smear, frame comparison, contact sheets and audio attack estimates.
 - [Art review](profiles/review.md) for visual hierarchy, brand identity and transition checks.
 
-## Try the tools
+## Requirements and contributions
 
-Run these from the skill directory with Python 3.10+. The planner reports inclusive frame ranges; it does not start a render.
-
-```sh
-python tools/studio.py route "Nike Run Club onboarding"
-python tools/plan.py "running shoe ad" 1200 180:225 222:250 --handles 6
-python profiles/motion-sfx/scripts/sfx.py search click --picks --max-ms 500
-```
-
-The two changes merge into frames **174–256** (83 frames). Global changes may require a full render. Use Node.js 22.13+ for the starter and FFmpeg for video inspection. The starter has its own dependencies; see its README before installing. Claude Code, rendering services and project assets are not included.
-
-## Integrity and contributions
-
-Run `python tools/studio.py verify` against a clean installation. CI also exercises routing, range planning, motion helpers and SFX integrity. These checks do not certify artistic quality. For intentional package changes, regenerate manifests with `python tools/manifest.py` after reviewing staged files.
+The optional helpers use Python 3.10+, the starter uses Node.js 22.13+, and video inspection uses FFmpeg. See the [tool guide](tools/USAGE.md) for technical instructions. Automated checks cover profile routing, frame ranges, motion helpers and sound library integrity.
 
 Issues and pull requests are welcome. Include the brief, expected route, actual result and minimal reproduction. Do not submit private project files, credentials or third-party media.
 
 ## Credits and rights
 
-See [third-party notices](NOTICE.md) for licenses and sources. No commercial songs, private campaign footage or branded notification recordings are included. Supply assets appropriate for your intended use. This is an independent project, not affiliated with Anthropic, Remotion or the brands mentioned.
+See [third-party notices](NOTICE.md) for licenses and sources. No commercial songs, private campaign footage or branded notification recordings are included. Supply assets appropriate for your intended use. This is an independent project, not affiliated with Anthropic, Remotion or any featured brand.
