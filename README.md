@@ -9,7 +9,7 @@
 
 **One prompt. Under an hour.** An unofficial Apple Music concept film made with Motion Studio and Claude Code, from the first tap to a record made of album covers.
 
-[![Apple Music concept film — album covers arranged in concentric rings](showcase/apple-music.jpg)](https://github.com/katsudc/motion-studio/releases/download/v1.1.0/apple.mp4)
+<video src="https://github.com/user-attachments/assets/27d15556-224d-46ee-89d8-46d1290d2c3d" width="800" controls></video>
 
 [Download the original MP4](https://github.com/katsudc/motion-studio/releases/download/v1.1.0/apple.mp4) · 28 seconds · 1080p · 60 fps · Turkish
 
