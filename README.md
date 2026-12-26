@@ -5,6 +5,16 @@
 
 **One Claude Code skill for directing, editing and reviewing Remotion films.** Give it a brief, not a list of tools. Motion Studio selects the relevant profiles, keeps picture and sound on one timeline, and scopes revisions to the parts that changed.
 
+## Showcase · Apple Music
+
+**One prompt. Under an hour.** An unofficial Apple Music concept film made with Motion Studio and Claude Code, from the first tap to a record made of album covers.
+
+[![Apple Music concept film — album covers arranged in concentric rings](showcase/apple-music.jpg)](https://github.com/katsudc/motion-studio/releases/download/v1.1.0/apple.mp4)
+
+[Download the original MP4](https://github.com/katsudc/motion-studio/releases/download/v1.1.0/apple.mp4) · 28 seconds · 1080p · 60 fps · Turkish
+
+Time is the creator's estimate for this project, not a benchmark. The film and soundtrack are separate from the skill and are not licensed for reuse.
+
 ## Quick start
 
 1. [Download the release ZIP](https://github.com/katsudc/motion-studio/releases/latest). Extract the inner `motion-studio` directory into your project's `.claude/skills/` folder. The entry point should be `.claude/skills/motion-studio/SKILL.md`.
