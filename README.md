@@ -9,7 +9,7 @@
 
 **One prompt. Under an hour.** An unofficial Apple Music concept film made with Motion Studio and Claude Code, from the first tap to a record made of album covers.
 
-<video src="https://github.com/user-attachments/assets/27d15556-224d-46ee-89d8-46d1290d2c3d" width="800" controls></video>
+https://github.com/user-attachments/assets/27d15556-224d-46ee-89d8-46d1290d2c3d
 
 [Download the original MP4](https://github.com/katsudc/motion-studio/releases/download/v1.1.0/apple.mp4) · 28 seconds · 1080p · 60 fps · Turkish
 
@@ -23,40 +23,12 @@ Time is the creator's estimate for this project, not a benchmark. The film and s
 
 ## Prompts to try
 
-### App launch
-
 ```text
-Create a 15-second launch film for a shared notes app. Start with one blinking cursor. Turn it into a second writer's cursor and show two people finishing the same sentence. Keep the final sentence readable.
+Create a 15-second app launch film. Turn a blinking cursor into a live collaboration between two writers.
 ```
 
-### Product commercial
-
 ```text
-Make a 20-second running shoe ad using my product photos and track footage. Turn a lane line into the outline of the sole on the beat drop. Show me a short preview with sound before rendering the full film.
-```
-
-### Concert edit
-
-```text
-Cut my concert clips into a 15-second vertical edit. Start on a close-up, freeze the performer for one beat like a printed poster, then let the crowd burst through the poster as the music changes.
-```
-
-### Kinetic typography
-
-```text
-Animate the phrase “Make room for sound” in eight seconds. Start with the letters packed tightly together. Let the bass push them apart, then hold the full phrase in silence.
-```
-
-### Sound revision
-
-```text
-Keep every frame and the music unchanged. Remove the repeated whooshes, keep the final impact, and send me a short before-and-after comparison at matched volume.
-```
-
-### Edit review
-
-```text
-Watch my preview and identify the weakest transition. Give me the timestamp, explain where the eye loses focus, and suggest one fix. Don't change any files yet.
+Cut my concert clips into a vertical edit. On the beat drop, transition from a close-up to the crowd.
 ```
 
 ## Inside
